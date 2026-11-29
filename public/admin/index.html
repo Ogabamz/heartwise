@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Heartwise – owner dashboard</title>
+<meta name="theme-color" content="#14231C">
+<link rel="manifest" href="/admin/manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="login" class="login">
+  <form id="loginForm">
+    <h1>Heartwise</h1>
+    <label>Owner password <input type="password" name="pw" autocomplete="current-password" required></label>
+    <button class="btn">Open dashboard</button>
+    <p class="msg" data-loginmsg></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <strong>Heartwise</strong>
+    <nav role="tablist">
+      <button data-tab="orders" class="on">Orders</button>
+      <button data-tab="books">Books</button>
+      <button data-tab="expenses">Expenses</button>
+      <button data-tab="stock">Stock</button>
+      <button data-tab="reorders">Reorders</button>
+      <button data-tab="log">Log</button>
+    </nav>
+  </header>
+
+  <main>
+    <section data-panel="orders">
+      <div class="toolbar">
+        <select data-filter>
+          <option value="open">Open orders</option><option value="new">New</option><option value="confirmed">Confirmed</option>
+          <option value="assigned">With rider</option><option value="delivered">Delivered</option><option value="cancelled">Cancelled</option><option value="all">All</option>
+        </select>
+        <input type="search" data-search placeholder="Search name, phone or HW-number">
+        <button class="btn ghost" data-refresh>Refresh</button>
+      </div>
+      <div data-orders class="cards"></div>
+    </section>
+
+    <section data-panel="books" hidden>
+      <div class="toolbar">
+        <input type="month" data-month>
+        <button class="btn ghost" data-print>Print or save as PDF</button>
+        <button class="btn ghost" data-export="ledger.csv">Ledger CSV</button>
+        <button class="btn ghost" data-export="orders.csv">All orders CSV</button>
+        <button class="btn ghost" data-export="meta-audience.csv">Buyers list for Meta</button>
+      </div>
+      <div data-books class="books"></div>
+    </section>
+
+    <section data-panel="expenses" hidden>
+      <form data-expform class="inline-form">
+        <input type="date" name="date" required>
+        <select name="category">
+          <option>Ads</option><option>Rider</option><option>Tools</option><option>Packaging</option><option>Data/Airtime</option><option>Bank charges</option><option>Other</option>
+        </select>
+        <input type="number" name="amount" placeholder="Amount ₦" min="1" required>
+        <input name="note" placeholder="Note (eg Meta ads week 1)">
+        <input name="order_ref" placeholder="HW-number (optional)">
+        <button class="btn">Add expense</button>
+      </form>
+      <div data-explist></div>
+    </section>
+
+    <section data-panel="stock" hidden>
+      <form data-stockform class="inline-form">
+        <input type="date" name="date" required>
+        <input type="number" name="packs" placeholder="Packs (+ in, − out)" required>
+        <input type="number" name="unit_cost" placeholder="Cost per pack ₦">
+        <input name="note" placeholder="Note (eg bought from upline)">
+        <button class="btn">Record stock</button>
+      </form>
+      <p data-stockonhand class="big"></p>
+      <div data-stocklist></div>
+    </section>
+
+    <section data-panel="reorders" hidden>
+      <p>Customers whose last pack arrived 25 or more days ago and who have no open order. Tap to send a reminder.</p>
+      <div data-reorders class="cards"></div>
+    </section>
+
+    <section data-panel="log" hidden>
+      <p>Every change is logged with its old value. Tap Undo to put the old value back.</p>
+      <div data-log></div>
+    </section>
+  </main>
+</div>
+<div class="toast" data-toast role="status" hidden></div>
+<script src="/admin/admin.js" defer></script>
+</body>
+</html>

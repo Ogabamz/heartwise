@@ -1,0 +1,23 @@
+name = "heartwise"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "heartwise-db"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+
+# Public business settings. Secrets (passwords, tokens) are NOT kept here.
+# Set secrets with:  npx wrangler pages secret put NAME
+[vars]
+BRAND_NAME = "Heartwise"
+PRODUCT_NAME = "Heartwise Daily Pack"
+UNIT_PRICE = "136000"
+UNIT_COST = "106000"
+OTHER_DELIVERY_FEE = "5000"
+MAX_QTY = "6"
+BUSINESS_WHATSAPP = "2349168524520"     # eg 2348031234567
+SITE_URL = ""              # eg https://heartwise.com.ng
+OWNER_WHATSAPP = "2349168524520"        # number that receives order alerts, eg 2348031234567
+OWNER_EMAIL = "kingfishbamz@gmail.com"
+META_PIXEL_ID = ""

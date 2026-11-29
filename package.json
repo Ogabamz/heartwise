@@ -1,0 +1,19 @@
+{
+  "name": "heartwise",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy",
+    "db:init": "wrangler d1 execute heartwise-db --remote --file=schema.sql",
+    "build": "node worker/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "wrangler": "^4.169.1"
+  },
+  "private": true
+}

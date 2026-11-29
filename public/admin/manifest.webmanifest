@@ -1,0 +1,9 @@
+{
+  "name": "Heartwise Dashboard",
+  "short_name": "Heartwise",
+  "start_url": "/admin/",
+  "display": "standalone",
+  "background_color": "#EEF3EF",
+  "theme_color": "#14231C",
+  "icons": [{ "src": "/admin/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
