@@ -45,7 +45,7 @@ Open `wrangler.toml`. Fill in these settings:
 - `OWNER_EMAIL`: the email address that receives order alerts
 - `SITE_URL`, for example `https://heartwise.com.ng`
 
-Price, cost and delivery fee are already set: ₦136,000, ₦106,000 and ₦5,000.
+Price, cost and delivery fee are already set: ₦152,000, ₦122,000 and ₦5,000.
 
 ### 5. Set the secrets
 Run each command. Type the value when the terminal asks for it.
@@ -76,7 +76,7 @@ npx wrangler pages secret put RESEND_KEY
 Put these four photos in `public/assets/`:
 - `pack.jpg`: the full pack together. Use a portrait shot.
 - `gel.jpg`: the Aloe Vera Gel.
-- `garlic.jpg`: the Garlic-Thyme.
+- `cardio.jpg`: the CardioHealth with CoQ10 box.
 - `arctic.jpg`: the Arctic Sea.
 
 Then publish again (step 6). Until the photos are in, the site shows a neat tinted panel.

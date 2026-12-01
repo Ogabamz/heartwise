@@ -8,8 +8,8 @@ export function config(env) {
   return {
     brand: env.BRAND_NAME || 'Heartwise',
     product: env.PRODUCT_NAME || 'Heartwise Daily Pack',
-    unitPrice: n(env.UNIT_PRICE, 136000),
-    unitCost: n(env.UNIT_COST, 106000),          // price minus ~₦30,000 profit
+    unitPrice: n(env.UNIT_PRICE, 152000),
+    unitCost: n(env.UNIT_COST, 122000),          // price minus ~₦30,000 profit
     otherDeliveryFee: n(env.OTHER_DELIVERY_FEE, 5000),
     maxQty: n(env.MAX_QTY, 6),
     businessWhatsapp: env.BUSINESS_WHATSAPP || '', // 234XXXXXXXXXX

@@ -3,7 +3,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const naira = (v) => '₦' + Number(v).toLocaleString('en-NG');
-  let cfg = { unitPrice: 136000, otherDeliveryFee: 5000, freeCities: ['Lagos', 'Abuja', 'Port Harcourt', 'Warri'], maxQty: 6, businessWhatsapp: '', pixelId: '' };
+  let cfg = { unitPrice: 152000, otherDeliveryFee: 5000, freeCities: ['Lagos', 'Abuja', 'Port Harcourt', 'Warri'], maxQty: 6, businessWhatsapp: '', pixelId: '' };
   let qty = 1;
   const started = Date.now();
 
