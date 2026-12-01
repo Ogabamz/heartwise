@@ -20,4 +20,4 @@ BUSINESS_WHATSAPP = "2349168524520"     # eg 2348031234567
 SITE_URL = ""              # eg https://heartwise.com.ng
 OWNER_WHATSAPP = "2349168524520"        # number that receives order alerts, eg 2348031234567
 OWNER_EMAIL = "kingfishbamz@gmail.com"
-META_PIXEL_ID = ""
+META_PIXEL_ID = "30434144439520029"
