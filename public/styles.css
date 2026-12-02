@@ -190,3 +190,25 @@ input:focus, select:focus, textarea:focus { border-color: var(--aloe); outline: 
   .stack li { flex-direction: column; gap: 0; }
   .stack li span { text-align: left; font-size: .9rem; }
 }
+
+/* Heart Check quiz */
+.quiz { max-width: 720px; margin: 0 auto; padding: 3rem 1.2rem 4rem; min-height: 70vh; }
+.quiz h1 { max-width: none; }
+.q-progress { height: 10px; background: var(--mist); border-radius: 99px; overflow: hidden; margin-bottom: 1rem; }
+.q-progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--aloe), var(--gold)); transition: width .25s; }
+.q-count { color: #46584E; margin: 0 0 .4rem; }
+.q-options { display: grid; gap: .8rem; margin: 1.4rem 0; }
+.q-opt { text-align: left; font: 700 1.1rem var(--body); color: var(--ink); background: #fff; border: 3px solid var(--rule); border-radius: 14px; padding: 1rem 1.2rem; cursor: pointer; }
+.q-opt:hover, .q-opt.on { border-color: var(--aloe); background: #EEF8E4; }
+.q-back { background: none; border: 0; font: inherit; cursor: pointer; padding: 0; }
+.score-ring { width: 130px; height: 130px; border-radius: 50%; border: 10px solid var(--aloe); display: grid; place-content: center; text-align: center; margin-bottom: 1rem; }
+.q-result.high .score-ring { border-color: var(--heart); }
+.score-ring b { font: italic 800 2.6rem/1 var(--display); color: var(--aloe-deep); }
+.score-ring span { color: #46584E; font-size: .9rem; }
+.box-first { background: var(--sun); border-radius: 14px; padding: 1.1rem 1.3rem; margin: 1.2rem 0; }
+.box-first p { margin: 0; }
+.tips { padding-left: 1.3rem; }
+.tips li { margin-bottom: .7rem; }
+.q-cta { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; align-items: center; margin: 1.6rem 0; }
+.science-cta { margin-top: 1.6rem; }
+.check-cta { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; margin-top: 1.4rem; }

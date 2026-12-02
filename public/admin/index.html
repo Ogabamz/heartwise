@@ -29,6 +29,7 @@
       <button data-tab="expenses">Expenses</button>
       <button data-tab="stock">Stock</button>
       <button data-tab="reorders">Reorders</button>
+      <button data-tab="replies">Replies</button>
       <button data-tab="log">Log</button>
     </nav>
   </header>
@@ -88,6 +89,12 @@
       <div data-reorders class="cards"></div>
     </section>
 
+    <section data-panel="replies" hidden>
+      <h2>WhatsApp replies</h2>
+      <p class="muted">Save each one once as a WhatsApp Business quick reply, using the name shown (for example /price). Then type / in any chat to send it.</p>
+      <div data-replies></div>
+    </section>
+
     <section data-panel="log" hidden>
       <p>Every change is logged with its old value. Tap Undo to put the old value back.</p>
       <div data-log></div>
@@ -95,6 +102,7 @@
   </main>
 </div>
 <div class="toast" data-toast role="status" hidden></div>
+<script src="/admin/replies.js" defer></script>
 <script src="/admin/admin.js" defer></script>
 </body>
 </html>

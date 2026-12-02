@@ -1,0 +1,45 @@
+@font-face{font-family:P;src:url(poppins-latin-800-italic.woff2);font-weight:800;font-style:italic}
+@font-face{font-family:P;src:url(poppins-latin-700-italic.woff2);font-weight:700;font-style:italic}
+@font-face{font-family:P;src:url(poppins-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:A;src:url(/home/claude/fonts/AtkinsonHyperlegible-Regular.ttf);font-weight:400}
+@font-face{font-family:A;src:url(/home/claude/fonts/AtkinsonHyperlegible-Bold.ttf);font-weight:700}
+@page{size:A5;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:11.5pt/1.45 A,sans-serif;color:#0F2A12;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:148mm;height:210mm;padding:12mm 11mm 14mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:P;font-style:italic;font-weight:800;color:#0B5D12;margin:0 0 .35em;line-height:1.05}
+h1{font-size:30pt}
+h2{font-size:19pt}
+h3{font-size:12.5pt;font-weight:700}
+p{margin:0 0 .6em}
+ul{margin:.2em 0 .7em;padding-left:1.1em}
+li{margin-bottom:.25em}
+.cover{background:radial-gradient(circle at 75% 20%,#FAE323 0,#8CC63F 30%,#179127 70%,#0B5D12 100%);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.cover h1{color:#fff;font-size:34pt;text-shadow:0 2px 0 rgba(0,0,0,.15)}
+.cover .sub{font-family:A,sans-serif;font-weight:700;font-size:13pt;color:#FAE323;max-width:90mm}
+.logo{font:italic 800 16pt P;color:#fff;display:flex;align-items:center;gap:6px}
+.logo svg{width:34px}
+.heart{font-size:70pt;color:#E31B13;line-height:1;text-shadow:0 4px 0 rgba(0,0,0,.12)}
+.foot{position:absolute;left:11mm;right:11mm;bottom:6mm;font-size:8pt;color:#5B6B5E;display:flex;justify-content:space-between;border-top:1px solid #E9D98A;padding-top:2mm}
+.cover .foot{color:#E6F2DA;border-color:rgba(255,255,255,.35)}
+.box{background:#FFF8DC;border-radius:10px;padding:4mm 5mm;margin:3mm 0}
+.box.red{border-left:5px solid #E31B13}
+.box.gold{background:#FAE323}
+.big{font:italic 800 26pt P;color:#E31B13;line-height:1}
+table{width:100%;border-collapse:collapse;font-size:10pt}
+th,td{border-bottom:1px solid #E9D98A;padding:2mm 1.5mm;text-align:left;vertical-align:top}
+th{background:#0B5D12;color:#fff;font-weight:700}
+td.x{color:#8a3b35}
+td.y{color:#0B5D12;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:2mm;margin:2mm 0 3mm}
+.tags span{background:#EEF8E4;border:1px solid #8CC63F;border-radius:99px;padding:1mm 3mm;font-size:10pt}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:12mm;margin-bottom:4mm;min-height:10mm}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:9mm;height:9mm;border-radius:50%;background:#F5C400;color:#0F2A12;font:italic 800 14pt/9mm P;text-align:center}
+.log th,.log td{border:1px solid #CFD8C9;padding:1.6mm 1.2mm;height:10.2mm;font-size:9pt}
+.log th{font-size:8.5pt}
+.log td:first-child{width:9mm;text-align:center;font-weight:700;color:#0B5D12}
+.disc{font-size:8.5pt;color:#46584E}
+.wa{display:inline-block;background:#F5C400;border-radius:99px;padding:2mm 5mm;font-family:A,sans-serif;font-weight:700;font-size:12pt;color:#0F2A12}

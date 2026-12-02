@@ -31,16 +31,20 @@
   });
 
   // ---------- WhatsApp message templates ----------
+  const SITE = (window.HW_REPLIES && HW_REPLIES.site) || location.origin;
   const wa = (phone, text) => `https://wa.me/${phone || ''}?text=${encodeURIComponent(text)}`;
   const msgs = {
     confirm: (o) => `Hello ${first(o.name)}, thank you for your Heartwise order ${o.ref}.\n\n${o.qty} x Heartwise Daily Pack\nTotal: ${naira(o.total)}\nAddress: ${o.address}${o.landmark ? ' (near ' + o.landmark + ')' : ''}\n\n` +
-      (o.payment_mode === 'POD' ? 'Our rider will call you before arrival. When your pack arrives, check the seals, then pay by transfer.' : 'Please pay by transfer and send the proof here. We dispatch as soon as we see it.') +
-      (bank ? `\n\nAccount details:\n${bank}\nAmount: ${naira(o.total)}\nNarration: ${o.ref}` : ''),
+      (o.payment_mode === 'POD' ? 'Our rider will call you before arrival. When your pack arrives, check the seals, then pay by transfer. If a seal is broken or an item is wrong, do not pay.' : 'Please pay by transfer and send the proof here. We dispatch as soon as we see it.') +
+      (bank ? `\n\nAccount details:\n${bank}\nAmount: ${naira(o.total)}\nNarration: ${o.ref}` : '') +
+      `\n\nYour free Daily Routine and BP Log card: ${SITE}/guides/daily-routine-bp-log.pdf\nYour free Food Guide: ${SITE}/guides/heart-smart-food-guide.pdf`,
     onway: (o) => `Hello ${first(o.name)}, your Heartwise pack (${o.ref}) is on the way today.${o.rider ? ' Your rider is ' + o.rider + '.' : ''} Please keep your phone on.`,
     receipt: (o) => `RECEIPT – Heartwise\nOrder: ${o.ref}\nCustomer: ${o.name}\nItem: ${o.qty} x Heartwise Daily Pack – ${naira(o.unit_price * o.qty)}\nDelivery: ${o.delivery_fee ? naira(o.delivery_fee) : 'Free'}\nTotal paid: ${naira(o.total)}\nDate paid: ${(o.paid_at || today()).slice(0, 10)}\n\nThank you for choosing Heartwise.`,
+    checkin: (o) => `Hello ${first(o.name)}, it is Heartwise. You have had your pack for about a week. Is the daily routine going well? Any question about it, ask me here. Remember to tick your card and write your BP readings.`,
     review: (o) => `Hello ${first(o.name)}, how are you finding your Heartwise Daily Pack? If you are happy with it, a short voice note or 20-second video about your experience would help other families trust us. Only share if you are comfortable. Thank you.`,
     rider: (o) => `DELIVERY ${o.ref}\n${o.name}\n+${o.phone}\n${o.address}${o.landmark ? '\nNear: ' + o.landmark : ''}\n${o.city}${o.state ? ', ' + o.state : ''}\n${o.qty} pack(s)\n` +
-      (o.payment_mode === 'POD' ? `COLLECT ${naira(o.total)} by transfer on delivery` : 'ALREADY PAID – do not collect'),
+      (o.payment_mode === 'POD' ? `COLLECT ${naira(o.total)} by transfer on delivery` : 'ALREADY PAID – do not collect') +
+      '\nLet the customer check the seals before paying. If a seal is broken or an item is wrong, bring the pack back.',
     reorder: (c) => `Hello ${first(c.name)}, your last Heartwise pack arrived about ${c.days_ago} days ago, so it may be running low. Reply YES and we deliver your next pack. Pay on delivery as before.`,
   };
 
@@ -77,7 +81,7 @@
           <a class="btn small ghost" target="_blank" rel="noopener" href="${wa('', msgs.rider(o))}">Send to rider</a>
           <a class="btn small ghost" target="_blank" rel="noopener" href="${wa(o.phone, msgs.onway(o))}">On the way</a>
           ${o.paid ? `<a class="btn small ghost" target="_blank" rel="noopener" href="${wa(o.phone, msgs.receipt(o))}">Send receipt</a>` : ''}
-          ${o.status === 'delivered' ? `<a class="btn small ghost" target="_blank" rel="noopener" href="${wa(o.phone, msgs.review(o))}">Ask for testimonial</a>` : ''}
+          ${o.status === 'delivered' ? `<a class="btn small ghost" target="_blank" rel="noopener" href="${wa(o.phone, msgs.checkin(o))}">Day-7 check-in</a><a class="btn small ghost" target="_blank" rel="noopener" href="${wa(o.phone, msgs.review(o))}">Ask for testimonial</a>` : ''}
         </div>
       </article>`).join('');
   }
@@ -181,7 +185,18 @@
   });
 
   // ---------- Tabs ----------
-  const loaders = { orders: loadOrders, books: loadBooks, expenses: loadExpenses, stock: loadStock, reorders: loadReorders, log: loadLog };
+  // ---------- Replies (copy into WhatsApp) ----------
+  function loadReplies() {
+    const R = window.HW_REPLIES; if (!R) return;
+    const items = [{ key: 'greeting', when: 'Set once as the WhatsApp Business greeting message', text: R.greeting },
+      { key: 'away', when: 'Set once as the away message', text: R.away }, ...R.quick];
+    $('[data-replies]').innerHTML = items.map((r, n) => `<article class="card"><h3>/${esc(r.key)}</h3><p class="muted">${esc(r.when)}</p>
+      <pre class="reply">${esc(r.text)}</pre><div class="actions"><button class="btn small" data-copy="${n}">Copy</button></div></article>`).join('');
+    $('[data-replies]').onclick = (e) => { const n = e.target.dataset.copy; if (n == null) return;
+      navigator.clipboard.writeText(items[n].text).then(() => toast('Copied. Paste it in WhatsApp.')); };
+  }
+
+  const loaders = { orders: loadOrders, books: loadBooks, expenses: loadExpenses, stock: loadStock, reorders: loadReorders, replies: loadReplies, log: loadLog };
   $$('[data-tab]').forEach((b) => b.addEventListener('click', () => {
     $$('[data-tab]').forEach((x) => x.classList.toggle('on', x === b));
     $$('[data-panel]').forEach((p) => (p.hidden = p.dataset.panel !== b.dataset.tab));

@@ -7,7 +7,7 @@ import { join, extname, relative } from 'node:path';
 const root = new URL('..', import.meta.url).pathname;
 const pub = join(root, 'public');
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',
-  '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain' };
+  '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain', '.pdf': 'application/pdf' };
 const assets = {};
 (function walk(d) {
   for (const f of readdirSync(d)) {

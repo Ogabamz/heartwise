@@ -31,7 +31,7 @@ Plain, warm and calm. Short active sentences. Speak like a trusted son or daught
 1. "Look after the heart that looks after your family." (carer and self-buyer)
 2. "Send Mummy and Daddy daily heart care. They pay when it arrives." (carer)
 3. "Original Forever products. Sealed. Pay on delivery." (trust)
-4. "One packet, one glass of gel, two softgels. A daily routine you will not forget." (habit, against forgetting)
+4. "One glass of gel, one packet, your softgels. A daily routine you will not forget." (habit, against forgetting)
 5. "Works alongside your doctor's advice." (against fake-cure fatigue)
 
 ## Contact block

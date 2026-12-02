@@ -43,7 +43,7 @@
     try { const r = await fetch('/api/config'); if (r.ok) cfg = { ...cfg, ...(await r.json()) }; } catch (e) {}
     $$('[data-price]').forEach((el) => (el.textContent = naira(cfg.unitPrice)));
     $$('[data-otherfee]').forEach((el) => (el.textContent = naira(cfg.otherDeliveryFee)));
-    const chat = waLink('Hello Heartwise, I have a question about the Daily Pack.');
+    const chat = waLink('PACK – Hello Heartwise, I have a question about the Daily Pack.');
     $$('[data-wafoot]').forEach((a) => (a.href = chat));
     pixel(cfg.pixelId);
     render();
@@ -122,8 +122,8 @@
       $('[data-donetext]').textContent = `Thank you, ${b.name.split(' ')[0]}. Your total is ${naira(d.total)}, including ${naira(d.deliveryFee)} delivery. Tap the button below. We confirm your order on WhatsApp and send our account details there. We dispatch as soon as your payment arrives.`;
     }
     const msg = d.paymentMode === 'POD'
-      ? `Hello Heartwise, I just placed order ${d.ref} (${b.qty} pack) for delivery in ${b.city}. Please confirm my delivery day.`
-      : `Hello Heartwise, I just placed order ${d.ref} (${b.qty} pack) for delivery to ${b.state || b.city}. Please send me the account details for ${naira(d.total)}.`;
+      ? `ORDER – Hello Heartwise, I just placed order ${d.ref} (${b.qty} pack) for delivery in ${b.city}. Please confirm my delivery day.`
+      : `ORDER – Hello Heartwise, I just placed order ${d.ref} (${b.qty} pack) for delivery to ${b.state || b.city}. Please send me the account details for ${naira(d.total)}.`;
     $('[data-wa]').href = waLink(msg);
     if (!cfg.businessWhatsapp) $('[data-wa]').hidden = true;
     done.hidden = false;

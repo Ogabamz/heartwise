@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(poppins-latin-800-italic.woff2);font-weight:800;font-style:italic}
+@font-face{font-family:P;src:url(poppins-latin-700-italic.woff2);font-weight:700;font-style:italic}
+@font-face{font-family:P;src:url(poppins-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:P;src:url(poppins-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'Atk';src:url(/home/claude/fonts/AtkinsonHyperlegible-Bold.ttf);font-weight:700}
+@font-face{font-family:'Atk';src:url(/home/claude/fonts/AtkinsonHyperlegible-Regular.ttf);font-weight:400}
+:root{--forest:#0B5D12;--leaf:#179127;--lime:#8CC63F;--sun:#FAE323;--gold:#F5C400;--heart:#E31B13;--cream:#FFF8DC;--ink:#0F2A12}
+body{margin:0;background:#333}
+.ad{position:relative;overflow:hidden;color:#fff;font-family:'Atk',sans-serif;
+ background:radial-gradient(circle at 80% 8%,rgba(250,227,35,.35) 0,transparent 30%),radial-gradient(circle at 10% 90%,rgba(140,198,63,.35) 0,transparent 35%),linear-gradient(170deg,#127A1C 0%,#0B5D12 55%,#063A0B 100%)}
+.logo{position:absolute;left:60px;display:flex;align-items:center;gap:14px;font:italic 800 46px P;color:#fff}
+.eyebrow{position:absolute;left:60px;right:60px;font:700 36px/1.25 'Atk',sans-serif;color:var(--sun)}
+h1{position:absolute;left:60px;right:60px;margin:0;font:italic 800 120px/0.98 P;letter-spacing:-2px;text-shadow:0 6px 0 rgba(0,0,0,.2)}
+h1 em{font-style:italic;color:var(--sun)}
+.pulse{position:absolute;left:0;right:0}
+.pulse path{fill:none;stroke:var(--heart);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 12px rgba(227,27,19,.7))}
+.body{position:absolute;left:60px;right:60px;font:400 40px/1.35 'Atk',sans-serif;color:#E6F2DA}
+.body b{color:#fff}
+.monitor{position:absolute;background:#0F2A12;border:10px solid #DDE6D6;border-radius:40px;box-shadow:0 20px 40px rgba(0,0,0,.4);display:grid;place-items:center;text-align:center}
+.monitor .scr{background:#B9D98A;border-radius:18px;margin:0 auto;padding:24px 0;font:800 120px/1 P;color:#0F2A12;letter-spacing:0}
+.monitor .lbl{font:700 30px 'Atk',sans-serif;color:#DDE6D6;margin-top:14px}
+.cta{position:absolute;left:60px;right:60px;background:var(--gold);color:var(--ink);border-radius:999px;text-align:center;font:italic 800 50px/1.1 P;padding:34px 30px;box-shadow:0 12px 0 #9a7400,0 18px 30px rgba(0,0,0,.35)}
+.cta small{display:block;font:700 30px 'Atk',sans-serif;font-style:normal;margin-top:6px}
+.free{position:absolute;left:60px;right:60px;text-align:center;font:700 32px 'Atk',sans-serif;color:var(--sun)}
+.foot{position:absolute;left:40px;right:40px;bottom:36px;font:400 21px 'Atk',sans-serif;color:#BFD8B0;text-align:center}
+.pack{position:absolute;filter:drop-shadow(0 14px 14px rgba(0,0,0,.4))}
+</style></head><body><div id="out"></div><script>
+const LOGO='<svg viewBox="0 0 48 48" width="64" height="64"><path fill="#E31B13" d="M24 42C8 31 3 23 6 15c3-8 13-9 18-1 5-8 15-7 18 1 3 8-2 16-18 27z"/><path d="M6 25h10l3-6 5 12 3-8 2 2h13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const PULSE=(w)=>`<svg class="pulse" viewBox="0 0 1080 200" width="${w}" height="200"><path d="M0 100 H330 L360 100 L385 30 L415 170 L445 60 L465 100 H640 L655 100 L665 85 L675 115 L685 100 H1080"/></svg>`;
+const V={
+ C:{eyebrow:'1 in 3 Nigerian adults has high blood pressure.', h:'Most of them <em>feel fine.</em>',
+    body:'High blood pressure is called the <b>silent killer</b>. It often shows no sign until a stroke. Nigerian stroke experts say about <b>1 in 4 stroke patients is under 50.</b>',
+    feedCta:'Take the free 1-minute Heart Check', statusCta:'Tap “Send message”', statusSmall:'Get the free Heart-Smart Nigerian Food Guide'},
+ D:{eyebrow:'A question for every Nigerian son and daughter:', h:'When last did <em>Mummy</em> check her BP?',
+    body:'High blood pressure usually has <b>no signs</b>. A pharmacy check takes <b>five minutes</b>. One number can protect the woman who raised you.',
+    feedCta:'Take the free Heart Check for her', statusCta:'Tap “Send message”', statusSmall:'Get the free Heart-Smart Nigerian Food Guide', monitor:true},
+};
+function ad(id,fmt,v){
+ const S=fmt==='status', W=1080, H=S?1920:1350, c=V[v], t=S?200:56;
+ const small = S ? c.statusSmall : 'Then get a free Heart-Smart Nigerian Food Guide';
+ return `<div class="ad" id="${id}" style="width:${W}px;height:${H}px">
+  <div class="logo" style="top:${t}px">${LOGO}Heartwise</div>
+  <div class="eyebrow" style="top:${t+120}px">${c.eyebrow}</div>
+  <h1 style="top:${t+(S?230:200)}px;${c.monitor&&!S?'right:430px;font-size:96px':''}${c.monitor&&S?'font-size:112px':''}">${c.h}</h1>
+  ${c.monitor?`<div class="monitor" style="${S?`left:250px;width:580px;top:${t+600}px;height:340px`:`right:60px;top:${t+200}px;width:340px;height:300px`}"><div><div class="scr" style="${S?'width:460px;font-size:100px':'width:250px;font-size:52px;padding:18px 0'}">???/??</div><div class="lbl">mmHg</div></div></div>`
+   :`<div style="position:absolute;left:0;top:${t+(S?700:470)}px">${PULSE(W)}</div>`}
+  <div class="body" style="top:${S?1170:t+(c.monitor?620:690)}px">${c.body}</div>
+  <div class="cta" style="${S?'bottom:400px':'bottom:150px'}">${S?c.statusCta:c.feedCta}<small>${small}</small></div>
+  ${S?`<div class="free" style="bottom:335px">Free. No sign-up. On WhatsApp 0916 852 4520.</div>`:`<div class="free" style="bottom:96px">Free. One minute. For you or a parent.</div>`}
+  <div class="foot" style="${S?'bottom:270px':''}">This is general information, not a diagnosis. Heartwise sells food supplements, not medicine.</div>
+ </div>`;}
+document.getElementById('out').innerHTML=ad('coldC-feed','feed','C')+ad('coldD-feed','feed','D')+ad('coldC-status','status','C')+ad('coldD-status','status','D');
+</script></body></html>

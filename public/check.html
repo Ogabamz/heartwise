@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 1-minute Heart Check – Heartwise</title>
+<meta name="description" content="Six quick questions about everyday heart habits. Free. Get simple Nigerian food tips and a free Heart-Smart Food Guide.">
+<meta property="og:title" content="The 1-minute Heart Check">
+<meta property="og:description" content="Six quick questions about everyday heart habits, for you or a parent. Free.">
+<meta property="og:image" content="/assets/pack.jpg">
+<meta name="theme-color" content="#0B5D12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Poppins:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="quiz-page">
+
+<header class="bar">
+  <a class="logo" href="/" aria-label="Heartwise home">
+    <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M1 13h9l3-7 5 14 4-10 3 3h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Heartwise
+  </a>
+</header>
+
+<main class="quiz">
+  <section class="q-intro" id="intro">
+    <p class="eyebrow-red">1 in 3 Nigerian adults has high blood pressure. Most feel nothing.</p>
+    <h1>The 1-minute Heart Check</h1>
+    <p class="lede">Six quick questions about everyday habits. Do it for yourself or for a parent. At the end you get simple food tips and a free Heart-Smart Nigerian Food Guide.</p>
+    <button class="btn" type="button" id="start">Start the check</button>
+    <p class="small">Free. No sign-up. This check is not a diagnosis. Only a BP reading can tell you your blood pressure.</p>
+  </section>
+
+  <section class="q-card" id="card" hidden aria-live="polite">
+    <div class="q-progress"><span id="bar"></span></div>
+    <p class="q-count" id="count"></p>
+    <h2 id="question"></h2>
+    <div class="q-options" id="options"></div>
+    <button class="link q-back" type="button" id="back">Back</button>
+  </section>
+
+  <section class="q-result" id="result" hidden tabindex="-1">
+    <div class="score-ring"><b id="score"></b><span>of 12</span></div>
+    <h2 id="band"></h2>
+    <p id="bandText"></p>
+    <div class="box-first">
+      <h3>Step 1: check the BP. It is free.</h3>
+      <p id="bpText"></p>
+    </div>
+    <h3 id="tipsHead">Your three food and habit tips</h3>
+    <ol class="tips" id="tips"></ol>
+    <div class="q-cta">
+      <a class="btn" id="waGuide" href="#" target="_blank" rel="noopener">Send me the free Food Guide on WhatsApp</a>
+      <a class="link" id="toPack" href="/?utm_source=check#science">See what supports the heart every day</a>
+    </div>
+    <p class="small">This check gives general information. It is not a diagnosis or medical advice. If you take medicine or feel unwell, talk to your doctor.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Heartwise</strong></p>
+  <p>Heartwise products are food supplements. They are not medicines and do not diagnose, treat or cure any disease. If you take medicine, ask your doctor first.</p>
+  <p><a data-wafoot href="#" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
+</footer>
+
+<script src="/check.js" defer></script>
+</body>
+</html>
