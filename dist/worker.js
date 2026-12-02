@@ -1,4 +1,4 @@
-var g={"/admin/admin.css":{t:"text/css",b:!1,d:`:root { --ink:#14231C; --aloe:#2F6B4F; --aloe-deep:#1E4A36; --mist:#EEF3EF; --gold:#B9832A; --rule:#CFDCD3; --err:#A3261F; }
+var x={"/admin/admin.css":{t:"text/css",b:!1,d:`:root { --ink:#14231C; --aloe:#2F6B4F; --aloe-deep:#1E4A36; --mist:#EEF3EF; --gold:#B9832A; --rule:#CFDCD3; --err:#A3261F; }
 [hidden] { display: none !important; }
 .row label { display: flex; gap: .4rem; align-items: center; font-weight: 700; }
 * { box-sizing: border-box; }
@@ -402,17 +402,19 @@ tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
 </header>
 
 <main id="top">
+  <p class="callout">For Nigerians who want to protect their own heart, or the heart of a parent they love.</p>
   <div class="hero-wrap"><section class="hero">
     <div class="hero-copy">
+      <p class="eyebrow-red">1 in 3 Nigerian adults has high blood pressure. Most feel nothing.</p>
       <h1>Look after the heart that looks after your family.</h1>
-      <p class="lede">The Heartwise Daily Pack brings three trusted supplements together for daily heart and circulation support. We deliver to your door. You pay when it arrives.</p>
+      <p class="lede">A simple daily routine of three trusted supplements for heart support. Delivered to your door. You check the seals, then you pay.</p>
       <div class="price-line">
         <span class="price" data-price>\u20A6152,000</span>
-        <span class="price-note">per pack, with free delivery in Lagos, Abuja, Port Harcourt and Warri</span>
+        <span class="price-note">full pack. Free delivery and pay on delivery in Lagos, Abuja, Port Harcourt and Warri.</span>
       </div>
       <div class="hero-actions">
         <a class="btn" href="#order">Order and pay on delivery</a>
-        <a class="link" href="#pack">See what is inside</a>
+        <a class="link" href="#why">First, tell me what it is</a>
       </div>
     </div>
     <figure class="hero-photo">
@@ -425,32 +427,115 @@ tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
   </section></div>
 
   <section class="assure" aria-label="Why buyers trust us">
-    <div><strong>Pay when it arrives</strong><span>In Lagos, Abuja, Port Harcourt and Warri you pay the rider by transfer after you see your pack.</span></div>
-    <div><strong>Sealed, genuine products</strong><span>Every item comes factory-sealed, with its batch number and expiry date printed on it.</span></div>
-    <div><strong>Certified aloe</strong><span>The aloe gel carries the International Aloe Science Council seal for aloe content and purity.</span></div>
-    <div><strong>A receipt every time</strong><span>You get a written receipt on WhatsApp for every payment you make.</span></div>
+    <div><strong>Made by Forever Living</strong><span>A US company founded in 1978. It sells in over 160 countries. Original products only.</span></div>
+    <div><strong>Pay when it arrives</strong><span>In Lagos, Abuja, Port Harcourt and Warri you pay after you see your pack.</span></div>
+    <div><strong>Check the seals first</strong><span>Every item comes factory-sealed with its batch number and expiry date.</span></div>
+    <div><strong>A receipt every time</strong><span>You get a written receipt on WhatsApp for every payment.</span></div>
+  </section>
+
+  <section id="why" class="story">
+    <h2>The problem nobody feels until it is too late</h2>
+    <div class="story-grid">
+      <div>
+        <p>High blood pressure is called the <b>silent killer</b>. Nigerian doctors say about one in three adults has it. Many find out only when a stroke, a heart attack or kidney trouble arrives.</p>
+        <p>It is no longer an old person's problem. Nigerian stroke experts report that about <b>one in four stroke patients is under 50</b>. High blood pressure sits behind up to nine in ten strokes.</p>
+        <p>Most families already know someone. A father who "was fine last week". An aunty who now walks with a stick.</p>
+      </div>
+      <div class="why-fail">
+        <h3>Why good intentions fail</h3>
+        <p>A Nigerian study asked people on BP treatment why they missed doses. The top reasons:</p>
+        <ul class="bars">
+          <li><span style="--w:61%"></span><b>61%</b> forgot</li>
+          <li><span style="--w:57%"></span><b>57%</b> money ran short</li>
+        </ul>
+        <p>A routine only helps if you keep it. So we made this one simple.</p>
+        <p class="small">Source: study of adults on BP treatment in Nigeria, published on PubMed Central.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="science">
+    <h2>What your heart needs more of after 40</h2>
+    <p class="intro">Your heart beats about 100,000 times a day. Three groups of nutrients support that work. The Heartwise pack brings all three into one routine.</p>
+    <div class="sci-grid">
+      <article>
+        <h3>CoQ10: energy for heart cells</h3>
+        <p>Heart cells use CoQ10 to turn food into energy. Your body makes it. Researchers at the Linus Pauling Institute note that <b>CoQ10 levels in body tissues fall as we age</b>. Common cholesterol drugs called statins also lower blood CoQ10.</p>
+      </article>
+      <article>
+        <h3>Omega-3: the heart's oil</h3>
+        <p>EPA and DHA are the omega-3s in oily fish. European food regulators approve this plain statement: <b>EPA and DHA contribute to the normal function of the heart</b>, from 250 mg a day. Many diets get very little.</p>
+      </article>
+      <article>
+        <h3>B vitamins: the clean-up crew</h3>
+        <p>Vitamins B6, B12 and folic acid help the body process homocysteine. Doctors watch this substance in heart health. Regulators approve the statement that these vitamins <b>contribute to normal homocysteine metabolism</b>.</p>
+      </article>
+    </div>
   </section>
 
   <section id="pack" class="pack">
-    <h2>Three products. One daily routine.</h2>
+    <h2>One pack. One simple routine.</h2>
     <div class="items">
       <article class="item">
-        <figure><img src="/assets/gel.jpg" alt="Aloe Vera Gel bottle" onerror="this.closest('figure').classList.add('no-img')"><figcaption>Aloe Vera Gel</figcaption></figure>
-        <h3>Aloe Vera Gel</h3>
-        <p>Inner-leaf aloe vera gel. Sugar-free, with no added preservatives. It supports digestion and nutrient uptake, which is the base of the daily routine.</p>
+        <figure><img src="/assets/gel.jpg" alt="Forever Aloe Vera Gel bottle" onerror="this.closest('figure').classList.add('no-img')"><figcaption>Aloe Vera Gel</figcaption></figure>
+        <h3>1. Pour the Aloe Vera Gel</h3>
+        <p>An inner-leaf aloe drink. It is the base you mix your CardioHealth into. One litre in each bottle.</p>
       </article>
       <article class="item">
-        <figure><img src="/assets/cardio.jpg" alt="CardioHealth with CoQ10 box and packets" onerror="this.closest('figure').classList.add('no-img')"><figcaption>CardioHealth with CoQ10</figcaption></figure>
-        <h3>CardioHealth with CoQ10</h3>
-        <p>CoQ10 with vitamins B6, B12 and folic acid, plus grape seed, turmeric and olive leaf extracts. You stir one packet a day into your Aloe Vera Gel.</p>
+        <figure><img src="/assets/cardio.jpg" alt="Forever CardioHealth with CoQ10 box and packets" onerror="this.closest('figure').classList.add('no-img')"><figcaption>CardioHealth with CoQ10</figcaption></figure>
+        <h3>2. Stir in one CardioHealth packet</h3>
+        <p>CoQ10 with vitamins B6, B12 and folic acid, plus grape seed, turmeric and olive leaf extracts. 30 packets in each box.</p>
       </article>
       <article class="item">
-        <figure><img src="/assets/arctic.jpg" alt="Arctic Sea omega-3 softgels" onerror="this.closest('figure').classList.add('no-img')"><figcaption>Arctic Sea</figcaption></figure>
-        <h3>Arctic Sea</h3>
-        <p>Omega-3 fatty acids EPA and DHA from fish and calamari oil. Omega-3s support normal heart function.</p>
+        <figure><img src="/assets/arctic.jpg" alt="Forever Arctic Sea omega-3 softgels" onerror="this.closest('figure').classList.add('no-img')"><figcaption>Arctic Sea</figcaption></figure>
+        <h3>3. Take your Arctic Sea softgels</h3>
+        <p>Omega-3 EPA and DHA from fish oil and calamari oil. 120 softgels in each bottle.</p>
       </article>
     </div>
-    <p class="small">Take each product as its label directs.</p>
+    <p class="routine">One glass, one packet, your softgels. A routine simple enough to keep on busy days. Follow each label for the exact amount.</p>
+  </section>
+
+  <section class="compare">
+    <h2>Why families choose Heartwise</h2>
+    <div class="cmp-wrap">
+    <table class="cmp">
+      <thead><tr><th></th><th>Heartwise</th><th>Market "BP cure" herbs</th></tr></thead>
+      <tbody>
+        <tr><td>Made by a known global company</td><td class="y">Yes, Forever Living</td><td class="n">Often unknown</td></tr>
+        <tr><td>Factory-sealed with batch and expiry</td><td class="y">Yes</td><td class="n">Rarely</td></tr>
+        <tr><td>Honest about what it does</td><td class="y">Supports your heart. Works alongside your doctor.</td><td class="n">Promises to "cure"</td></tr>
+        <tr><td>Pay after you see it</td><td class="y">Yes, in 4 cities</td><td class="n">Usually pay first</td></tr>
+        <tr><td>Receipt and support on WhatsApp</td><td class="y">Yes</td><td class="n">Seller often disappears</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small">Nigerian fact-checkers often warn against posts that claim herbs cure high blood pressure. We will never make that claim.</p>
+  </section>
+
+  <section class="offer">
+    <h2>What you get</h2>
+    <div class="offer-box">
+      <ul class="stack">
+        <li><b>Forever Aloe Vera Gel</b><span>1 litre</span></li>
+        <li><b>Forever CardioHealth with CoQ10</b><span>30 packets</span></li>
+        <li><b>Forever Arctic Sea</b><span>120 softgels</span></li>
+        <li class="bonus"><b>Free reorder reminder, so you never run out</b><span>on WhatsApp</span></li>
+        <li class="bonus"><b>Free delivery</b><span>Lagos, Abuja, PH, Warri</span></li>
+      </ul>
+      <div class="offer-price">
+        <p>Everything above</p>
+        <span class="price" data-price>\u20A6152,000</span>
+        <p class="small">Other states: <span data-otherfee>\u20A65,000</span> delivery, paid before dispatch.</p>
+        <a class="btn btn-block" href="#order">Order and pay on delivery</a>
+      </div>
+    </div>
+    <div class="promise">
+      <div class="seal-badge" aria-hidden="true">\u2665</div>
+      <div>
+        <h3>Our check-the-seal promise</h3>
+        <p>Open your pack in front of the rider. If a seal is broken or an item is wrong, do not pay. The rider takes it back at no cost to you.</p>
+      </div>
+    </div>
   </section>
 
   <section class="steps">
@@ -458,13 +543,12 @@ tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
     <ol>
       <li><strong>You order here.</strong> It takes one minute. No account. No payment yet in our four cities.</li>
       <li><strong>We confirm on WhatsApp.</strong> You get your order number and delivery day.</li>
-      <li><strong>A rider brings your pack.</strong> Check the seals.</li>
+      <li><strong>A rider brings your pack.</strong> You check the seals.</li>
       <li><strong>You pay by transfer.</strong> Then you get your receipt on WhatsApp.</li>
     </ol>
-    <p class="small">Outside our four cities: delivery costs <span data-otherfee>\u20A65,000</span>. You pay by transfer before we dispatch.</p>
   </section>
 
-  <section class="voices" id="voices" hidden>
+<section class="voices" id="voices" hidden>
     <h2>From our customers</h2>
     <div class="voice-list" data-voices></div>
   </section>
@@ -472,10 +556,13 @@ tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
   <section class="faq">
     <h2>Questions buyers ask</h2>
     <details><summary>Is this the original product?</summary><p>Yes. Every product reaches you factory-sealed, with the maker's batch number and expiry date on the label. Check the seals before you pay.</p></details>
+    <details><summary>What exactly is this? Is it a drug?</summary><p>No. It is a pack of three food supplements: an aloe drink, a CoQ10 and vitamin powder and omega-3 softgels. They give your body nutrients that support normal heart function. They do not diagnose, treat or cure any disease. They do not replace your medicine.</p></details>
+    <details><summary>Will it lower my blood pressure?</summary><p>We do not promise that. Be careful of anyone who does. Keep taking what your doctor gives you and keep checking your BP. Heartwise adds daily nutritional support for your heart, alongside your doctor's advice.</p></details>
     <details><summary>Why is it \u20A6152,000?</summary><p>The pack holds three full-size products: a litre of Aloe Vera Gel, 30 CardioHealth packets and 120 Arctic Sea softgels. You pay for all three in one price, delivery included in our four cities.</p></details>
     <details><summary>How fast is delivery?</summary><p>In Lagos, Abuja, Port Harcourt and Warri we usually deliver in 1 to 3 days. Other states take 2 to 5 days after payment.</p></details>
-    <details><summary>Can I order for my parents?</summary><p>Yes. Put their name, phone and address in the form. We call them before the rider leaves. You can pay, or they can pay on delivery.</p></details>
+    <details><summary>Can I order for my parents?</summary><p>Yes. Many of our buyers do this. Put their name, phone and address in the form. We call them before the rider leaves. You can pay from anywhere by transfer, or they can pay on delivery.</p></details>
     <details><summary>I take blood pressure or blood-thinning medicine. Can I use this?</summary><p>Talk to your doctor first. CoQ10 and omega-3 can interact with some medicines, including blood thinners. Also ask a doctor first if you are pregnant or nursing. These are food supplements. They do not replace your medicine.</p></details>
+    <p class="ps"><b>P.S.</b> If you scrolled straight here: Heartwise is a one-minute daily heart support routine of three original Forever supplements. You pay only after you see the sealed pack at your door. <a href="#order">Order now</a> or <a data-wafoot href="#" target="_blank" rel="noopener">ask us on WhatsApp</a>.</p>
   </section>
 
   <section id="order" class="order">
@@ -830,23 +917,72 @@ input:focus, select:focus, textarea:focus { border-color: var(--aloe); outline: 
   .assure, .steps ol { grid-template-columns: 1fr; }
   #orderForm { grid-template-columns: 1fr; padding: 1.3rem; }
 }
-`}};var C=["Lagos","Abuja","Port Harcourt","Warri"];function f(e){let A=(t,a)=>t===void 0||t===""?a:Number(t);return{brand:e.BRAND_NAME||"Heartwise",product:e.PRODUCT_NAME||"Heartwise Daily Pack",unitPrice:A(e.UNIT_PRICE,152e3),unitCost:A(e.UNIT_COST,122e3),otherDeliveryFee:A(e.OTHER_DELIVERY_FEE,5e3),maxQty:A(e.MAX_QTY,6),businessWhatsapp:e.BUSINESS_WHATSAPP||"",pixelId:e.META_PIXEL_ID||"",siteUrl:e.SITE_URL||""}}function R(e,A,t){let a=C.includes(A),n=a?0:e.otherDeliveryFee;return{free:a,deliveryFee:n,paymentMode:a?"POD":"PREPAY",subtotal:e.unitPrice*t,total:e.unitPrice*t+n}}var x=e=>"\u20A6"+Number(e).toLocaleString("en-NG");var l=(e,A=200,t={})=>new Response(JSON.stringify(e),{status:A,headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store",...t}});function G(e){let t=String(e||"").replace(/\D/g,"");return t.startsWith("234")&&(t=t.slice(3)),t.startsWith("0")&&(t=t.slice(1)),/^[789][01]\d{8}$/.test(t)?"234"+t:null}async function u(e){let A=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(String(e).trim().toLowerCase()));return[...new Uint8Array(A)].map(t=>t.toString(16).padStart(2,"0")).join("")}var c=(e,A=300)=>String(e??"").replace(/[\u0000-\u001f]/g," ").trim().slice(0,A);async function h(e,A,t,a,n){await e.prepare("INSERT INTO audit(action, ref, before, after) VALUES (?, ?, ?, ?)").bind(A,t??null,a?JSON.stringify(a):null,n?JSON.stringify(n):null).run()}function j(e,A){if(e=String(e),A=String(A),e.length!==A.length)return!1;let t=0;for(let a=0;a<e.length;a++)t|=e.charCodeAt(a)^A.charCodeAt(a);return t===0}var m=()=>new Date(Date.now()+3600*1e3).toISOString().replace("T"," ").slice(0,19);async function k({env:e}){let A=f(e);return l({brand:A.brand,product:A.product,unitPrice:A.unitPrice,otherDeliveryFee:A.otherDeliveryFee,freeCities:C,maxQty:A.maxQty,businessWhatsapp:A.businessWhatsapp,pixelId:A.pixelId},200,{"cache-control":"public, max-age=300"})}function J(e,A){let t=e.payment_mode==="POD"?"Pay on delivery (free delivery)":`PAY FIRST by transfer (incl. ${x(e.delivery_fee)} delivery)`;return[`\u{1F6D2} NEW ORDER ${e.ref}`,`${e.name}`,`\u{1F4DE} +${e.phone}  wa.me/${e.phone}`,`\u{1F4CD} ${e.city}${e.state?", "+e.state:""}`,`${e.address}${e.landmark?" (near "+e.landmark+")":""}`,`\u{1F4E6} ${e.qty} x ${A.product}`,`\u{1F4B0} Total ${x(e.total)}`,`\u{1F4B3} ${t}`,A.siteUrl?`Open: ${A.siteUrl}/admin/#${e.ref}`:""].filter(Boolean).join(`
-`)}async function B(e,A){if(!e.WA_TOKEN||!e.WA_PHONE_NUMBER_ID||!e.OWNER_WHATSAPP)return"skipped";let t={messaging_product:"whatsapp",to:e.OWNER_WHATSAPP,type:"template",template:{name:e.WA_TEMPLATE||"new_order_alert",language:{code:e.WA_TEMPLATE_LANG||"en"},components:[{type:"body",parameters:[{type:"text",text:A.replace(/\n/g," | ").slice(0,1e3)}]}]}},a=await fetch(`https://graph.facebook.com/v21.0/${e.WA_PHONE_NUMBER_ID}/messages`,{method:"POST",headers:{authorization:`Bearer ${e.WA_TOKEN}`,"content-type":"application/json"},body:JSON.stringify(t)});return a.ok?"sent":`error ${a.status}`}async function H(e,A){if(!e.CALLMEBOT_PHONE||!e.CALLMEBOT_KEY)return"skipped";let t=`https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(e.CALLMEBOT_PHONE)}&text=${encodeURIComponent(A)}&apikey=${encodeURIComponent(e.CALLMEBOT_KEY)}`,a=await fetch(t);return a.ok?"sent":`error ${a.status}`}async function q(e,A,t){if(!e.RESEND_KEY||!e.OWNER_EMAIL)return"skipped";let a=await fetch("https://api.resend.com/emails",{method:"POST",headers:{authorization:`Bearer ${e.RESEND_KEY}`,"content-type":"application/json"},body:JSON.stringify({from:e.EMAIL_FROM||"Heartwise Orders <onboarding@resend.dev>",to:[e.OWNER_EMAIL],subject:A,text:t})});return a.ok?"sent":`error ${a.status}`}async function Y(e,A,t){let a=J(A,t);return(await Promise.allSettled([B(e,a),H(e,a),q(e,`New order ${A.ref} \u2013 ${x(A.total)} \u2013 ${A.city}`,a)])).map(r=>r.status==="fulfilled"?r.value:"error")}async function b(e,A,t,a){if(!e.META_PIXEL_ID||!e.META_CAPI_TOKEN)return"skipped";let[n,...r]=String(t.name||"").trim().split(/\s+/),s={ph:[await u(t.phone)],fn:n?[await u(n)]:void 0,ln:r.length?[await u(r.join(" "))]:void 0,ct:t.city?[await u(t.city.replace(/\s/g,""))]:void 0,country:[await u("ng")],external_id:[await u(t.phone)],fbp:t.fbp||void 0,fbc:t.fbc||void 0,client_ip_address:t.client_ip||void 0,client_user_agent:t.user_agent||void 0},i={data:[{event_name:A,event_time:Math.floor(Date.now()/1e3),event_id:`${t.ref}-${A}`,action_source:"website",event_source_url:e.SITE_URL||void 0,user_data:s,custom_data:{currency:"NGN",value:a,content_name:"Heartwise Daily Pack",num_items:t.qty}}],...e.META_TEST_CODE?{test_event_code:e.META_TEST_CODE}:{}},o=await fetch(`https://graph.facebook.com/v21.0/${e.META_PIXEL_ID}/events?access_token=${e.META_CAPI_TOKEN}`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(i)});return o.ok?"sent":`error ${o.status}`}var W=[...C,"Other"];async function v({request:e,env:A,waitUntil:t}){let a;try{a=await e.json()}catch{return l({error:"Bad request"},400)}if(a.company||a.t&&Date.now()-Number(a.t)<3e3)return l({ok:!0,ref:"HW-0000"});let n=f(A),r=c(a.name,80),s=G(a.phone),i=W.includes(a.city)?a.city:null,o=c(a.state,40),d=c(a.address,300),w=c(a.landmark,120),K=Math.min(Math.max(parseInt(a.qty,10)||1,1),n.maxQty),E={};if(r.length<3&&(E.name="Enter your full name."),s||(E.phone="Enter a valid Nigerian phone number."),i||(E.city="Choose your city."),i==="Other"&&o.length<2&&(E.state="Enter your state."),d.length<10&&(E.address="Enter your full delivery address."),Object.keys(E).length)return l({error:"Check the form",errors:E},422);let y=R(n,i,K),S=`HW-${await A.DB.prepare("UPDATE counters SET value = value + 1 WHERE name = 'order' RETURNING value").first("value")}`,p={ref:S,created_at:m(),name:r,phone:s,city:i,state:i==="Other"?o:null,address:d,landmark:w,qty:K,unit_price:n.unitPrice,delivery_fee:y.deliveryFee,total:y.total,unit_cost:n.unitCost,payment_mode:y.paymentMode,source:c(a.source,120),fbp:c(a.fbp,120),fbc:c(a.fbc,200),client_ip:e.headers.get("cf-connecting-ip")||"",user_agent:c(e.headers.get("user-agent"),300)};await A.DB.prepare(`INSERT INTO orders (ref, created_at, name, phone, city, state, address, landmark, qty, unit_price,
+
+/* Long-form sales page */
+.callout { margin: 0; background: var(--aloe-deep); color: var(--sun); text-align: center; font: 700 1rem var(--body); padding: .6rem 1.2rem; }
+.eyebrow-red { color: var(--heart); font-weight: 700; margin: 0 0 .6rem; }
+.story, .science, .compare, .offer { max-width: var(--wrap); margin: 0 auto; padding: 5rem 1.2rem 0; }
+.story-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.4rem; align-items: start; }
+.story-grid p { max-width: 62ch; }
+.why-fail { background: var(--mist); border-left: 6px solid var(--heart); border-radius: 14px; padding: 1.6rem; }
+.bars { list-style: none; padding: 0; margin: 1rem 0; }
+.bars li { position: relative; padding: .55rem .8rem; margin-bottom: .5rem; border-radius: 8px; background: #fff; overflow: hidden; }
+.bars li span { position: absolute; inset: 0 auto 0 0; width: var(--w); background: rgba(227,27,19,.16); }
+.bars li b { position: relative; color: var(--heart); margin-right: .4rem; font-size: 1.2rem; }
+.science { text-align: left; }
+.science .intro { max-width: 62ch; font-size: 1.1rem; }
+.sci-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 1.6rem; }
+.sci-grid article { border-top: 6px solid var(--aloe); padding-top: 1rem; }
+.sci-grid article:nth-child(2) { border-color: var(--gold); }
+.sci-grid article:nth-child(3) { border-color: var(--heart); }
+.routine { margin-top: 2rem; background: var(--sun); border-radius: 14px; padding: 1.1rem 1.4rem; font-weight: 700; }
+.cmp-wrap { overflow-x: auto; }
+.cmp { width: 100%; border-collapse: collapse; margin-top: 1rem; min-width: 560px; }
+.cmp th, .cmp td { padding: .85rem 1rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.cmp thead th:nth-child(2) { background: var(--aloe-deep); color: #fff; border-radius: 12px 12px 0 0; }
+.cmp td.y { background: #EEF8E4; font-weight: 700; color: var(--aloe-deep); }
+.cmp td.n { color: #6B5A55; }
+.offer-box { display: grid; grid-template-columns: 1.4fr 1fr; gap: 0; border: 4px solid var(--gold); border-radius: 20px; overflow: hidden; margin-top: 1rem; }
+.stack { list-style: none; margin: 0; padding: 1.6rem; }
+.stack li { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-bottom: 1px dashed var(--rule); }
+.stack li span { color: #46584E; text-align: right; }
+.stack li.bonus b::before { content: '+ '; color: var(--aloe); }
+.offer-price { background: var(--aloe-deep); color: #fff; padding: 1.8rem; display: flex; flex-direction: column; justify-content: center; gap: .6rem; }
+.offer-price .small { color: #DDEBD2; }
+.offer-price p { margin: 0; }
+.btn-block { display: block; text-align: center; width: 100%; }
+.promise { display: flex; gap: 1.2rem; align-items: center; margin-top: 1.6rem; background: var(--mist); border-radius: 16px; padding: 1.4rem; }
+.seal-badge { flex: none; width: 72px; height: 72px; border-radius: 50%; background: var(--gold); color: var(--heart); display: grid; place-items: center; font-size: 2rem; border: 4px dashed var(--aloe-deep); }
+.promise h3 { margin-bottom: .3rem; }
+.promise p { margin: 0; }
+.ps { margin-top: 2rem; padding: 1.2rem 1.4rem; border-left: 6px solid var(--gold); background: var(--mist); border-radius: 0 12px 12px 0; }
+@media (max-width: 820px) {
+  .story-grid, .sci-grid, .offer-box { grid-template-columns: 1fr; }
+  .story, .science, .compare, .offer { padding-top: 3.4rem; }
+}
+@media (max-width: 600px) {
+  .cmp { min-width: 0; font-size: .85rem; }
+  .cmp th, .cmp td { padding: .6rem .45rem; }
+  .stack li { flex-direction: column; gap: 0; }
+  .stack li span { text-align: left; font-size: .9rem; }
+}
+`}};var K=["Lagos","Abuja","Port Harcourt","Warri"];function u(e){let t=(a,n)=>a===void 0||a===""?n:Number(a);return{brand:e.BRAND_NAME||"Heartwise",product:e.PRODUCT_NAME||"Heartwise Daily Pack",unitPrice:t(e.UNIT_PRICE,152e3),unitCost:t(e.UNIT_COST,122e3),otherDeliveryFee:t(e.OTHER_DELIVERY_FEE,5e3),maxQty:t(e.MAX_QTY,6),businessWhatsapp:e.BUSINESS_WHATSAPP||"",pixelId:e.META_PIXEL_ID||"",siteUrl:e.SITE_URL||""}}function k(e,t,a){let n=K.includes(t),A=n?0:e.otherDeliveryFee;return{free:n,deliveryFee:A,paymentMode:n?"POD":"PREPAY",subtotal:e.unitPrice*a,total:e.unitPrice*a+A}}var b=e=>"\u20A6"+Number(e).toLocaleString("en-NG");var l=(e,t=200,a={})=>new Response(JSON.stringify(e),{status:t,headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store",...a}});function R(e){let a=String(e||"").replace(/\D/g,"");return a.startsWith("234")&&(a=a.slice(3)),a.startsWith("0")&&(a=a.slice(1)),/^[789][01]\d{8}$/.test(a)?"234"+a:null}async function y(e){let t=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(String(e).trim().toLowerCase()));return[...new Uint8Array(t)].map(a=>a.toString(16).padStart(2,"0")).join("")}var c=(e,t=300)=>String(e??"").replace(/[\u0000-\u001f]/g," ").trim().slice(0,t);async function E(e,t,a,n,A){await e.prepare("INSERT INTO audit(action, ref, before, after) VALUES (?, ?, ?, ?)").bind(t,a??null,n?JSON.stringify(n):null,A?JSON.stringify(A):null).run()}function j(e,t){if(e=String(e),t=String(t),e.length!==t.length)return!1;let a=0;for(let n=0;n<e.length;n++)a|=e.charCodeAt(n)^t.charCodeAt(n);return a===0}var f=()=>new Date(Date.now()+3600*1e3).toISOString().replace("T"," ").slice(0,19);async function G({env:e}){let t=u(e);return l({brand:t.brand,product:t.product,unitPrice:t.unitPrice,otherDeliveryFee:t.otherDeliveryFee,freeCities:K,maxQty:t.maxQty,businessWhatsapp:t.businessWhatsapp,pixelId:t.pixelId},200,{"cache-control":"public, max-age=300"})}function J(e,t){let a=e.payment_mode==="POD"?"Pay on delivery (free delivery)":`PAY FIRST by transfer (incl. ${b(e.delivery_fee)} delivery)`;return[`\u{1F6D2} NEW ORDER ${e.ref}`,`${e.name}`,`\u{1F4DE} +${e.phone}  wa.me/${e.phone}`,`\u{1F4CD} ${e.city}${e.state?", "+e.state:""}`,`${e.address}${e.landmark?" (near "+e.landmark+")":""}`,`\u{1F4E6} ${e.qty} x ${t.product}`,`\u{1F4B0} Total ${b(e.total)}`,`\u{1F4B3} ${a}`,t.siteUrl?`Open: ${t.siteUrl}/admin/#${e.ref}`:""].filter(Boolean).join(`
+`)}async function B(e,t){if(!e.WA_TOKEN||!e.WA_PHONE_NUMBER_ID||!e.OWNER_WHATSAPP)return"skipped";let a={messaging_product:"whatsapp",to:e.OWNER_WHATSAPP,type:"template",template:{name:e.WA_TEMPLATE||"new_order_alert",language:{code:e.WA_TEMPLATE_LANG||"en"},components:[{type:"body",parameters:[{type:"text",text:t.replace(/\n/g," | ").slice(0,1e3)}]}]}},n=await fetch(`https://graph.facebook.com/v21.0/${e.WA_PHONE_NUMBER_ID}/messages`,{method:"POST",headers:{authorization:`Bearer ${e.WA_TOKEN}`,"content-type":"application/json"},body:JSON.stringify(a)});return n.ok?"sent":`error ${n.status}`}async function H(e,t){if(!e.CALLMEBOT_PHONE||!e.CALLMEBOT_KEY)return"skipped";let a=`https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(e.CALLMEBOT_PHONE)}&text=${encodeURIComponent(t)}&apikey=${encodeURIComponent(e.CALLMEBOT_KEY)}`,n=await fetch(a);return n.ok?"sent":`error ${n.status}`}async function q(e,t,a){if(!e.RESEND_KEY||!e.OWNER_EMAIL)return"skipped";let n=await fetch("https://api.resend.com/emails",{method:"POST",headers:{authorization:`Bearer ${e.RESEND_KEY}`,"content-type":"application/json"},body:JSON.stringify({from:e.EMAIL_FROM||"Heartwise Orders <onboarding@resend.dev>",to:[e.OWNER_EMAIL],subject:t,text:a})});return n.ok?"sent":`error ${n.status}`}async function v(e,t,a){let n=J(t,a);return(await Promise.allSettled([B(e,n),H(e,n),q(e,`New order ${t.ref} \u2013 ${b(t.total)} \u2013 ${t.city}`,n)])).map(o=>o.status==="fulfilled"?o.value:"error")}async function C(e,t,a,n){if(!e.META_PIXEL_ID||!e.META_CAPI_TOKEN)return"skipped";let[A,...o]=String(a.name||"").trim().split(/\s+/),s={ph:[await y(a.phone)],fn:A?[await y(A)]:void 0,ln:o.length?[await y(o.join(" "))]:void 0,ct:a.city?[await y(a.city.replace(/\s/g,""))]:void 0,country:[await y("ng")],external_id:[await y(a.phone)],fbp:a.fbp||void 0,fbc:a.fbc||void 0,client_ip_address:a.client_ip||void 0,client_user_agent:a.user_agent||void 0},i={data:[{event_name:t,event_time:Math.floor(Date.now()/1e3),event_id:`${a.ref}-${t}`,action_source:"website",event_source_url:e.SITE_URL||void 0,user_data:s,custom_data:{currency:"NGN",value:n,content_name:"Heartwise Daily Pack",num_items:a.qty}}],...e.META_TEST_CODE?{test_event_code:e.META_TEST_CODE}:{}},r=await fetch(`https://graph.facebook.com/v21.0/${e.META_PIXEL_ID}/events?access_token=${e.META_CAPI_TOKEN}`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(i)});return r.ok?"sent":`error ${r.status}`}var W=[...K,"Other"];async function Y({request:e,env:t,waitUntil:a}){let n;try{n=await e.json()}catch{return l({error:"Bad request"},400)}if(n.company||n.t&&Date.now()-Number(n.t)<3e3)return l({ok:!0,ref:"HW-0000"});let A=u(t),o=c(n.name,80),s=R(n.phone),i=W.includes(n.city)?n.city:null,r=c(n.state,40),d=c(n.address,300),w=c(n.landmark,120),g=Math.min(Math.max(parseInt(n.qty,10)||1,1),A.maxQty),h={};if(o.length<3&&(h.name="Enter your full name."),s||(h.phone="Enter a valid Nigerian phone number."),i||(h.city="Choose your city."),i==="Other"&&r.length<2&&(h.state="Enter your state."),d.length<10&&(h.address="Enter your full delivery address."),Object.keys(h).length)return l({error:"Check the form",errors:h},422);let S=k(A,i,g),m=`HW-${await t.DB.prepare("UPDATE counters SET value = value + 1 WHERE name = 'order' RETURNING value").first("value")}`,p={ref:m,created_at:f(),name:o,phone:s,city:i,state:i==="Other"?r:null,address:d,landmark:w,qty:g,unit_price:A.unitPrice,delivery_fee:S.deliveryFee,total:S.total,unit_cost:A.unitCost,payment_mode:S.paymentMode,source:c(n.source,120),fbp:c(n.fbp,120),fbc:c(n.fbc,200),client_ip:e.headers.get("cf-connecting-ip")||"",user_agent:c(e.headers.get("user-agent"),300)};await t.DB.prepare(`INSERT INTO orders (ref, created_at, name, phone, city, state, address, landmark, qty, unit_price,
       delivery_fee, total, unit_cost, payment_mode, source, fbp, fbc, client_ip, user_agent)
-      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(p.ref,p.created_at,p.name,p.phone,p.city,p.state,p.address,p.landmark,p.qty,p.unit_price,p.delivery_fee,p.total,p.unit_cost,p.payment_mode,p.source,p.fbp,p.fbc,p.client_ip,p.user_agent).run(),await h(A.DB,"order.create",S,null,{total:p.total,city:p.city,qty:p.qty});let T=(async()=>{let I=await Y(A,p,n),N=await b(A,"Lead",p,p.total).catch(()=>"error");await h(A.DB,"order.notify",S,null,{whatsappCloud:I[0],callmebot:I[1],email:I[2],capiLead:N})})();return t?t(T):await T,l({ok:!0,ref:S,total:p.total,deliveryFee:p.delivery_fee,paymentMode:p.payment_mode,businessWhatsapp:n.businessWhatsapp})}var X=["new","confirmed","assigned","delivered","cancelled"],Z=["Ads","Rider","Tools","Packaging","Data/Airtime","Bank charges","Other"],P=()=>m().slice(0,7);async function D(e){let{request:A,env:t,params:a}=e,n=(A.headers.get("authorization")||"").replace(/^Bearer\s+/i,"");if(!t.ADMIN_PASSWORD||!j(n,t.ADMIN_PASSWORD))return l({error:"Unauthorised"},401);let r=a.path||[],s=`${A.method} ${r[0]||""}`,i=new URL(A.url),o=t.DB;try{switch(s){case"GET settings":return l({bankDetails:t.BANK_DETAILS||""});case"GET orders":return O(o,i);case"PATCH order":return _(e,r[1]);case"GET summary":return l(await ee(o,i.searchParams.get("month")||P(),f(t)));case"GET expenses":return Ae(o,i);case"POST expenses":return te(o,A);case"DELETE expenses":return ae(o,r[1]);case"GET stock":return l((await o.prepare("SELECT * FROM stock ORDER BY date DESC, id DESC LIMIT 200").all()).results);case"POST stock":return ne(o,A);case"GET reorders":return oe(o,i);case"GET audit":return l((await o.prepare("SELECT * FROM audit ORDER BY id DESC LIMIT 200").all()).results);case"POST revert":return re(o,r[1]);case"GET export":return se(o,r[1],i,f(t));default:return l({error:"Not found"},404)}}catch(d){return l({error:String(d.message||d)},500)}}async function O(e,A){let t=A.searchParams.get("status"),a=A.searchParams.get("q"),n=[],r=[];t&&t!=="all"&&(n.push("status = ?"),r.push(t)),a&&(n.push("(ref LIKE ? OR name LIKE ? OR phone LIKE ? OR address LIKE ?)"),r.push(...Array(4).fill(`%${a}%`)));let s=`SELECT * FROM orders ${n.length?"WHERE "+n.join(" AND "):""} ORDER BY id DESC LIMIT 300`;return l((await e.prepare(s).bind(...r).all()).results)}var $=["status","paid","rider","notes","qty","address","landmark","name"];async function L(e,A,t){let a=await e.prepare("SELECT * FROM orders WHERE ref = ?").bind(A).first();if(!a)throw new Error("Order not found");let n={};for(let o of $)o in t&&(n[o]=t[o]);if("status"in n&&!X.includes(n.status))throw new Error("Bad status");"paid"in n&&(n.paid=n.paid?1:0),"qty"in n&&(n.qty=Math.max(1,parseInt(n.qty,10)||1),n.total=a.unit_price*n.qty+a.delivery_fee);for(let o of["rider","notes","address","landmark","name"])o in n&&(n[o]=c(n[o],300));n.status==="delivered"&&!a.delivered_at&&(n.delivered_at=t.delivered_at||m()),n.status&&n.status!=="delivered"&&"delivered_at"in t&&(n.delivered_at=t.delivered_at),n.paid===1&&!a.paid&&(n.paid_at=t.paid_at||m()),n.paid===0&&(n.paid_at=null);let r=Object.keys(n);if(!r.length)return{before:a,after:a};await e.prepare(`UPDATE orders SET ${r.map(o=>`${o} = ?`).join(", ")} WHERE ref = ?`).bind(...r.map(o=>n[o]),A).run();let s=await e.prepare("SELECT * FROM orders WHERE ref = ?").bind(A).first(),i=o=>Object.fromEntries([...r].map(d=>[d,o[d]]));return await h(e,"order.update",A,i(a),i(s)),{before:a,after:s}}async function _({request:e,env:A,waitUntil:t},a){let n=await e.json(),{after:r}=await L(A.DB,a,n);if(r.paid&&!r.capi_sent){let s=b(A,"Purchase",r,r.total).then(async i=>{i==="sent"&&await A.DB.prepare("UPDATE orders SET capi_sent = 1 WHERE ref = ?").bind(a).run(),await h(A.DB,"capi.purchase",a,null,{result:i})}).catch(()=>{});t?t(s):await s}return l(r)}async function ee(e,A,t){let a=(U,...S)=>e.prepare(U).bind(...S).first(),n=await a(`SELECT COUNT(*) n, COALESCE(SUM(qty),0) packs, COALESCE(SUM(unit_price*qty),0) sales,
+      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(p.ref,p.created_at,p.name,p.phone,p.city,p.state,p.address,p.landmark,p.qty,p.unit_price,p.delivery_fee,p.total,p.unit_cost,p.payment_mode,p.source,p.fbp,p.fbc,p.client_ip,p.user_agent).run(),await E(t.DB,"order.create",m,null,{total:p.total,city:p.city,qty:p.qty});let T=(async()=>{let I=await v(t,p,A),N=await C(t,"Lead",p,p.total).catch(()=>"error");await E(t.DB,"order.notify",m,null,{whatsappCloud:I[0],callmebot:I[1],email:I[2],capiLead:N})})();return a?a(T):await T,l({ok:!0,ref:m,total:p.total,deliveryFee:p.delivery_fee,paymentMode:p.payment_mode,businessWhatsapp:A.businessWhatsapp})}var X=["new","confirmed","assigned","delivered","cancelled"],Z=["Ads","Rider","Tools","Packaging","Data/Airtime","Bank charges","Other"],P=()=>f().slice(0,7);async function D(e){let{request:t,env:a,params:n}=e,A=(t.headers.get("authorization")||"").replace(/^Bearer\s+/i,"");if(!a.ADMIN_PASSWORD||!j(A,a.ADMIN_PASSWORD))return l({error:"Unauthorised"},401);let o=n.path||[],s=`${t.method} ${o[0]||""}`,i=new URL(t.url),r=a.DB;try{switch(s){case"GET settings":return l({bankDetails:a.BANK_DETAILS||""});case"GET orders":return O(r,i);case"PATCH order":return _(e,o[1]);case"GET summary":return l(await ee(r,i.searchParams.get("month")||P(),u(a)));case"GET expenses":return te(r,i);case"POST expenses":return ae(r,t);case"DELETE expenses":return ne(r,o[1]);case"GET stock":return l((await r.prepare("SELECT * FROM stock ORDER BY date DESC, id DESC LIMIT 200").all()).results);case"POST stock":return Ae(r,t);case"GET reorders":return re(r,i);case"GET audit":return l((await r.prepare("SELECT * FROM audit ORDER BY id DESC LIMIT 200").all()).results);case"POST revert":return oe(r,o[1]);case"GET export":return se(r,o[1],i,u(a));default:return l({error:"Not found"},404)}}catch(d){return l({error:String(d.message||d)},500)}}async function O(e,t){let a=t.searchParams.get("status"),n=t.searchParams.get("q"),A=[],o=[];a&&a!=="all"&&(A.push("status = ?"),o.push(a)),n&&(A.push("(ref LIKE ? OR name LIKE ? OR phone LIKE ? OR address LIKE ?)"),o.push(...Array(4).fill(`%${n}%`)));let s=`SELECT * FROM orders ${A.length?"WHERE "+A.join(" AND "):""} ORDER BY id DESC LIMIT 300`;return l((await e.prepare(s).bind(...o).all()).results)}var $=["status","paid","rider","notes","qty","address","landmark","name"];async function L(e,t,a){let n=await e.prepare("SELECT * FROM orders WHERE ref = ?").bind(t).first();if(!n)throw new Error("Order not found");let A={};for(let r of $)r in a&&(A[r]=a[r]);if("status"in A&&!X.includes(A.status))throw new Error("Bad status");"paid"in A&&(A.paid=A.paid?1:0),"qty"in A&&(A.qty=Math.max(1,parseInt(A.qty,10)||1),A.total=n.unit_price*A.qty+n.delivery_fee);for(let r of["rider","notes","address","landmark","name"])r in A&&(A[r]=c(A[r],300));A.status==="delivered"&&!n.delivered_at&&(A.delivered_at=a.delivered_at||f()),A.status&&A.status!=="delivered"&&"delivered_at"in a&&(A.delivered_at=a.delivered_at),A.paid===1&&!n.paid&&(A.paid_at=a.paid_at||f()),A.paid===0&&(A.paid_at=null);let o=Object.keys(A);if(!o.length)return{before:n,after:n};await e.prepare(`UPDATE orders SET ${o.map(r=>`${r} = ?`).join(", ")} WHERE ref = ?`).bind(...o.map(r=>A[r]),t).run();let s=await e.prepare("SELECT * FROM orders WHERE ref = ?").bind(t).first(),i=r=>Object.fromEntries([...o].map(d=>[d,r[d]]));return await E(e,"order.update",t,i(n),i(s)),{before:n,after:s}}async function _({request:e,env:t,waitUntil:a},n){let A=await e.json(),{after:o}=await L(t.DB,n,A);if(o.paid&&!o.capi_sent){let s=C(t,"Purchase",o,o.total).then(async i=>{i==="sent"&&await t.DB.prepare("UPDATE orders SET capi_sent = 1 WHERE ref = ?").bind(n).run(),await E(t.DB,"capi.purchase",n,null,{result:i})}).catch(()=>{});a?a(s):await s}return l(o)}async function ee(e,t,a){let n=(U,...m)=>e.prepare(U).bind(...m).first(),A=await n(`SELECT COUNT(*) n, COALESCE(SUM(qty),0) packs, COALESCE(SUM(unit_price*qty),0) sales,
       COALESCE(SUM(delivery_fee),0) delivery, COALESCE(SUM(unit_cost*qty),0) cogs
-      FROM orders WHERE paid = 1 AND status != 'cancelled' AND substr(paid_at,1,7) = ?`,A),r=await a(`SELECT COUNT(*) n,
+      FROM orders WHERE paid = 1 AND status != 'cancelled' AND substr(paid_at,1,7) = ?`,t),o=await n(`SELECT COUNT(*) n,
       SUM(status='delivered') delivered, SUM(status='cancelled') cancelled,
       SUM(status IN ('new','confirmed','assigned')) open
-      FROM orders WHERE substr(created_at,1,7) = ?`,A),s=(await e.prepare(`SELECT category, SUM(amount) amount FROM expenses
-      WHERE deleted = 0 AND substr(date,1,7) = ? GROUP BY category ORDER BY amount DESC`).bind(A).all()).results,i=s.reduce((U,S)=>U+S.amount,0),o=s.find(U=>U.category==="Ads")?.amount||0,d=(await a("SELECT COALESCE(SUM(packs),0) v FROM stock")).v,w=(await a("SELECT COALESCE(SUM(qty),0) v FROM orders WHERE status = 'delivered'")).v,K=n.sales+n.delivery-n.cogs,E=K-i,y=await a(`SELECT COUNT(DISTINCT phone) total,
-      SUM(c > 1) repeat FROM (SELECT phone, COUNT(*) c FROM orders WHERE paid = 1 GROUP BY phone)`);return{month:A,packsSold:n.packs,paidOrders:n.n,sales:n.sales,deliveryIncome:n.delivery,cogs:n.cogs,grossProfit:K,expenses:s,expensesTotal:i,netProfit:E,adSpend:o,costPerSale:n.packs?Math.round(o/n.packs):null,ordersReceived:r.n||0,delivered:r.delivered||0,cancelled:r.cancelled||0,open:r.open||0,stockOnHand:d-w,buyersAllTime:y.total||0,repeatBuyers:y.repeat||0,target:{packs:100,profit:3e6,packsPct:Math.round(n.packs/100*100),profitPct:Math.round(E/3e6*100)},unitPrice:t.unitPrice,unitCost:t.unitCost}}async function Ae(e,A){let t=A.searchParams.get("month")||P();return l((await e.prepare("SELECT * FROM expenses WHERE deleted = 0 AND substr(date,1,7) = ? ORDER BY date DESC, id DESC").bind(t).all()).results)}async function te(e,A){let t=await A.json(),a=Math.round(Number(t.amount)),n=/^\d{4}-\d{2}-\d{2}$/.test(t.date)?t.date:m().slice(0,10),r=Z.includes(t.category)?t.category:"Other";if(!(a>0))return l({error:"Enter an amount"},422);let s=await e.prepare("INSERT INTO expenses(date, category, amount, note, order_ref) VALUES (?,?,?,?,?) RETURNING *").bind(n,r,a,c(t.note,200),c(t.order_ref,20)||null).first();return await h(e,"expense.add",String(s.id),null,s),l(s)}async function ae(e,A){let t=await e.prepare("SELECT * FROM expenses WHERE id = ?").bind(A).first();return t?(await e.prepare("UPDATE expenses SET deleted = 1 WHERE id = ?").bind(A).run(),await h(e,"expense.delete",String(A),t,{deleted:1}),l({ok:!0})):l({error:"Not found"},404)}async function ne(e,A){let t=await A.json(),a=parseInt(t.packs,10);if(!a)return l({error:"Enter number of packs"},422);let n=/^\d{4}-\d{2}-\d{2}$/.test(t.date)?t.date:m().slice(0,10),r=await e.prepare("INSERT INTO stock(date, packs, unit_cost, note) VALUES (?,?,?,?) RETURNING *").bind(n,a,t.unit_cost?Math.round(t.unit_cost):null,c(t.note,200)).first();return await h(e,"stock.add",String(r.id),null,r),l(r)}async function oe(e,A){let t=parseInt(A.searchParams.get("days")||"25",10),a=(await e.prepare(`
+      FROM orders WHERE substr(created_at,1,7) = ?`,t),s=(await e.prepare(`SELECT category, SUM(amount) amount FROM expenses
+      WHERE deleted = 0 AND substr(date,1,7) = ? GROUP BY category ORDER BY amount DESC`).bind(t).all()).results,i=s.reduce((U,m)=>U+m.amount,0),r=s.find(U=>U.category==="Ads")?.amount||0,d=(await n("SELECT COALESCE(SUM(packs),0) v FROM stock")).v,w=(await n("SELECT COALESCE(SUM(qty),0) v FROM orders WHERE status = 'delivered'")).v,g=A.sales+A.delivery-A.cogs,h=g-i,S=await n(`SELECT COUNT(DISTINCT phone) total,
+      SUM(c > 1) repeat FROM (SELECT phone, COUNT(*) c FROM orders WHERE paid = 1 GROUP BY phone)`);return{month:t,packsSold:A.packs,paidOrders:A.n,sales:A.sales,deliveryIncome:A.delivery,cogs:A.cogs,grossProfit:g,expenses:s,expensesTotal:i,netProfit:h,adSpend:r,costPerSale:A.packs?Math.round(r/A.packs):null,ordersReceived:o.n||0,delivered:o.delivered||0,cancelled:o.cancelled||0,open:o.open||0,stockOnHand:d-w,buyersAllTime:S.total||0,repeatBuyers:S.repeat||0,target:{packs:100,profit:3e6,packsPct:Math.round(A.packs/100*100),profitPct:Math.round(h/3e6*100)},unitPrice:a.unitPrice,unitCost:a.unitCost}}async function te(e,t){let a=t.searchParams.get("month")||P();return l((await e.prepare("SELECT * FROM expenses WHERE deleted = 0 AND substr(date,1,7) = ? ORDER BY date DESC, id DESC").bind(a).all()).results)}async function ae(e,t){let a=await t.json(),n=Math.round(Number(a.amount)),A=/^\d{4}-\d{2}-\d{2}$/.test(a.date)?a.date:f().slice(0,10),o=Z.includes(a.category)?a.category:"Other";if(!(n>0))return l({error:"Enter an amount"},422);let s=await e.prepare("INSERT INTO expenses(date, category, amount, note, order_ref) VALUES (?,?,?,?,?) RETURNING *").bind(A,o,n,c(a.note,200),c(a.order_ref,20)||null).first();return await E(e,"expense.add",String(s.id),null,s),l(s)}async function ne(e,t){let a=await e.prepare("SELECT * FROM expenses WHERE id = ?").bind(t).first();return a?(await e.prepare("UPDATE expenses SET deleted = 1 WHERE id = ?").bind(t).run(),await E(e,"expense.delete",String(t),a,{deleted:1}),l({ok:!0})):l({error:"Not found"},404)}async function Ae(e,t){let a=await t.json(),n=parseInt(a.packs,10);if(!n)return l({error:"Enter number of packs"},422);let A=/^\d{4}-\d{2}-\d{2}$/.test(a.date)?a.date:f().slice(0,10),o=await e.prepare("INSERT INTO stock(date, packs, unit_cost, note) VALUES (?,?,?,?) RETURNING *").bind(A,n,a.unit_cost?Math.round(a.unit_cost):null,c(a.note,200)).first();return await E(e,"stock.add",String(o.id),null,o),l(o)}async function re(e,t){let a=parseInt(t.searchParams.get("days")||"25",10),n=(await e.prepare(`
     SELECT phone, MAX(name) name, MAX(city) city, COUNT(*) orders, MAX(delivered_at) last_delivered,
            CAST(julianday('now') - julianday(MAX(delivered_at)) AS INTEGER) days_ago
     FROM orders WHERE status = 'delivered'
     GROUP BY phone
     HAVING days_ago >= ?
        AND NOT EXISTS (SELECT 1 FROM orders o2 WHERE o2.phone = orders.phone AND o2.status IN ('new','confirmed','assigned'))
-    ORDER BY days_ago DESC LIMIT 200`).bind(t).all()).results;return l(a)}async function re(e,A){let t=await e.prepare("SELECT * FROM audit WHERE id = ?").bind(A).first();if(!t||!t.before)return l({error:"Nothing to undo for this entry"},422);let a=JSON.parse(t.before);if(t.action==="order.update")await L(e,t.ref,a);else if(t.action==="expense.delete")await e.prepare("UPDATE expenses SET deleted = 0 WHERE id = ?").bind(t.ref).run(),await h(e,"expense.restore",t.ref,{deleted:1},{deleted:0});else return l({error:"This entry type cannot be undone"},422);return l({ok:!0})}var Q=(e,A)=>[A.join(","),...e.map(t=>A.map(a=>`"${String(t[a]??"").replace(/"/g,'""')}"`).join(","))].join(`\r
-`),M=(e,A)=>new Response("\uFEFF"+e,{headers:{"content-type":"text/csv; charset=utf-8","content-disposition":`attachment; filename="${A}"`}});async function se(e,A,t,a){let n=t.searchParams.get("month")||P();if(A==="orders.csv"){let r=(await e.prepare("SELECT * FROM orders ORDER BY id").all()).results;return M(Q(r,["ref","created_at","name","phone","city","state","address","landmark","qty","unit_price","delivery_fee","total","payment_mode","status","paid","paid_at","rider","delivered_at","source","notes"]),"heartwise-orders.csv")}if(A==="ledger.csv"){let r=(await e.prepare("SELECT * FROM orders WHERE paid = 1 AND status != 'cancelled' AND substr(paid_at,1,7) = ? ORDER BY paid_at").bind(n).all()).results,s=(await e.prepare("SELECT * FROM expenses WHERE deleted = 0 AND substr(date,1,7) = ? ORDER BY date").bind(n).all()).results,i=[];for(let o of r){let d=o.paid_at.slice(0,10);i.push({date:d,ref:o.ref,type:"Income",account:"Sales",description:`${o.qty} pack(s) \u2013 ${o.name}`,amount:o.unit_price*o.qty}),o.delivery_fee&&i.push({date:d,ref:o.ref,type:"Income",account:"Delivery fees",description:o.city,amount:o.delivery_fee}),i.push({date:d,ref:o.ref,type:"Cost of sales",account:"Stock used",description:`${o.qty} x ${o.unit_cost}`,amount:-o.unit_cost*o.qty})}for(let o of s)i.push({date:o.date,ref:o.order_ref||"",type:"Expense",account:o.category,description:o.note||"",amount:-o.amount});return i.sort((o,d)=>o.date.localeCompare(d.date)),M(Q(i,["date","ref","type","account","description","amount"]),`heartwise-ledger-${n}.csv`)}if(A==="meta-audience.csv"){let r=(await e.prepare(`SELECT phone, MAX(name) name, MAX(city) city, SUM(total) value FROM orders
-        WHERE paid = 1 GROUP BY phone`).all()).results.map(s=>{let[i,...o]=String(s.name).split(/\s+/);return{phone:"+"+s.phone,fn:i,ln:o.join(" "),ct:s.city,country:"NG",value:s.value}});return M(Q(r,["phone","fn","ln","ct","country","value"]),"heartwise-buyers-for-meta.csv")}return l({error:"Unknown export"},404)}var le=e=>Uint8Array.from(atob(e),A=>A.charCodeAt(0));function z(e){e.endsWith("/")&&(e+="index.html");let A=g[e]||g[e+"/index.html"]||g[e+".html"];if(!A)return null;let t=A.t.startsWith("image/")?"public, max-age=604800":"public, max-age=300";return new Response(A.b?le(A.d):A.d,{headers:{"content-type":A.t,"cache-control":t,"x-content-type-options":"nosniff"}})}var Ie={async fetch(e,A,t){let a=new URL(e.url),n=a.pathname,r={request:e,env:A,params:{},waitUntil:s=>t.waitUntil(s)};return n==="/api/config"&&e.method==="GET"?k(r):n==="/api/order"&&e.method==="POST"?v(r):n.startsWith("/api/admin/")?(r.params.path=n.slice(11).split("/").filter(Boolean),D(r)):n.startsWith("/api/")?new Response("Not found",{status:404}):n==="/admin"?Response.redirect(a.origin+"/admin/",301):z(n)||z("/index.html")}};export{Ie as default};
+    ORDER BY days_ago DESC LIMIT 200`).bind(a).all()).results;return l(n)}async function oe(e,t){let a=await e.prepare("SELECT * FROM audit WHERE id = ?").bind(t).first();if(!a||!a.before)return l({error:"Nothing to undo for this entry"},422);let n=JSON.parse(a.before);if(a.action==="order.update")await L(e,a.ref,n);else if(a.action==="expense.delete")await e.prepare("UPDATE expenses SET deleted = 0 WHERE id = ?").bind(a.ref).run(),await E(e,"expense.restore",a.ref,{deleted:1},{deleted:0});else return l({error:"This entry type cannot be undone"},422);return l({ok:!0})}var Q=(e,t)=>[t.join(","),...e.map(a=>t.map(n=>`"${String(a[n]??"").replace(/"/g,'""')}"`).join(","))].join(`\r
+`),M=(e,t)=>new Response("\uFEFF"+e,{headers:{"content-type":"text/csv; charset=utf-8","content-disposition":`attachment; filename="${t}"`}});async function se(e,t,a,n){let A=a.searchParams.get("month")||P();if(t==="orders.csv"){let o=(await e.prepare("SELECT * FROM orders ORDER BY id").all()).results;return M(Q(o,["ref","created_at","name","phone","city","state","address","landmark","qty","unit_price","delivery_fee","total","payment_mode","status","paid","paid_at","rider","delivered_at","source","notes"]),"heartwise-orders.csv")}if(t==="ledger.csv"){let o=(await e.prepare("SELECT * FROM orders WHERE paid = 1 AND status != 'cancelled' AND substr(paid_at,1,7) = ? ORDER BY paid_at").bind(A).all()).results,s=(await e.prepare("SELECT * FROM expenses WHERE deleted = 0 AND substr(date,1,7) = ? ORDER BY date").bind(A).all()).results,i=[];for(let r of o){let d=r.paid_at.slice(0,10);i.push({date:d,ref:r.ref,type:"Income",account:"Sales",description:`${r.qty} pack(s) \u2013 ${r.name}`,amount:r.unit_price*r.qty}),r.delivery_fee&&i.push({date:d,ref:r.ref,type:"Income",account:"Delivery fees",description:r.city,amount:r.delivery_fee}),i.push({date:d,ref:r.ref,type:"Cost of sales",account:"Stock used",description:`${r.qty} x ${r.unit_cost}`,amount:-r.unit_cost*r.qty})}for(let r of s)i.push({date:r.date,ref:r.order_ref||"",type:"Expense",account:r.category,description:r.note||"",amount:-r.amount});return i.sort((r,d)=>r.date.localeCompare(d.date)),M(Q(i,["date","ref","type","account","description","amount"]),`heartwise-ledger-${A}.csv`)}if(t==="meta-audience.csv"){let o=(await e.prepare(`SELECT phone, MAX(name) name, MAX(city) city, SUM(total) value FROM orders
+        WHERE paid = 1 GROUP BY phone`).all()).results.map(s=>{let[i,...r]=String(s.name).split(/\s+/);return{phone:"+"+s.phone,fn:i,ln:r.join(" "),ct:s.city,country:"NG",value:s.value}});return M(Q(o,["phone","fn","ln","ct","country","value"]),"heartwise-buyers-for-meta.csv")}return l({error:"Unknown export"},404)}var le=e=>Uint8Array.from(atob(e),t=>t.charCodeAt(0));function z(e){e.endsWith("/")&&(e+="index.html");let t=x[e]||x[e+"/index.html"]||x[e+".html"];if(!t)return null;let a=t.t.startsWith("image/")?"public, max-age=604800":"public, max-age=300";return new Response(t.b?le(t.d):t.d,{headers:{"content-type":t.t,"cache-control":a,"x-content-type-options":"nosniff"}})}var Ie={async fetch(e,t,a){let n=new URL(e.url),A=n.pathname,o={request:e,env:t,params:{},waitUntil:s=>a.waitUntil(s)};return A==="/api/config"&&e.method==="GET"?G(o):A==="/api/order"&&e.method==="POST"?Y(o):A.startsWith("/api/admin/")?(o.params.path=A.slice(11).split("/").filter(Boolean),D(o)):A.startsWith("/api/")?new Response("Not found",{status:404}):A==="/admin"?Response.redirect(n.origin+"/admin/",301):z(A)||z("/index.html")}};export{Ie as default};
