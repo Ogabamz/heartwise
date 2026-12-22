@@ -12,11 +12,11 @@ database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
 [vars]
 BRAND_NAME = "Heartwise"
 PRODUCT_NAME = "Heartwise Daily Pack"
-UNIT_PRICE = "152000"
+UNIT_PRICE = "150000"
 UNIT_COST = "122000"
 OTHER_DELIVERY_FEE = "5000"
 MAX_QTY = "6"
-BUSINESS_WHATSAPP = "2349168524520"     # eg 2348031234567
+BUSINESS_WHATSAPP = "2349063483741"     # eg 2348031234567
 SITE_URL = ""              # eg https://heartwise.com.ng
 OWNER_WHATSAPP = "2349168524520"        # number that receives order alerts, eg 2348031234567
 OWNER_EMAIL = "kingfishbamz@gmail.com"

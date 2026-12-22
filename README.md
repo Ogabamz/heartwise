@@ -45,7 +45,7 @@ Open `wrangler.toml`. Fill in these settings:
 - `OWNER_EMAIL`: the email address that receives order alerts
 - `SITE_URL`, for example `https://heartwise.com.ng`
 
-Price, cost and delivery fee are already set: ₦152,000, ₦122,000 and ₦5,000.
+Price, cost and delivery fee are already set: ₦150,000, ₦122,000 and ₦5,000.
 
 ### 5. Set the secrets
 Run each command. Type the value when the terminal asks for it.

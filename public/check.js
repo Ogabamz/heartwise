@@ -1,7 +1,7 @@
 // Heartwise Heart Check: six habit questions, a score of 0–12, tailored tips and a WhatsApp hand-off.
 (function () {
   const $ = (s) => document.querySelector(s);
-  let cfg = { businessWhatsapp: '2349168524520', pixelId: '' };
+  let cfg = { businessWhatsapp: '2349063483741', pixelId: '' };
   const params = new URLSearchParams(location.search);
   const track = (ev, data, custom) => { try { window.fbq && fbq(custom ? 'trackCustom' : 'track', ev, data || {}); } catch (e) {} };
 

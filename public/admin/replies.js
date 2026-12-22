@@ -11,7 +11,7 @@ Your free Heart-Smart Nigerian Food Guide: ${SITE}/guides/heart-smart-food-guide
 
 We sell one thing: the Heartwise Daily Pack. It is three original Forever Living supplements for daily heart support: Aloe Vera Gel, CardioHealth with CoQ10 and Arctic Sea omega-3.
 
-₦152,000. Free delivery and pay on delivery in Lagos, Abuja, Port Harcourt and Warri.
+₦150,000. Free delivery and pay on delivery in Lagos, Abuja, Port Harcourt and Warri.
 
 See how it works, or order in one minute: ${SITE}
 
@@ -37,7 +37,7 @@ It is daily support for your heart. It is not a medicine. Full details: ${SITE}`
 
 Follow each label for the exact amount. Every pack comes with our free Daily Routine and BP Log card.` },
       { key: 'price', when: 'Price / why so much?', text:
-`The full pack is ₦152,000. It holds three full-size original products: 1 litre of Aloe Vera Gel, 30 CardioHealth packets and 120 Arctic Sea softgels.
+`The full pack is ₦150,000. It holds three full-size original products: 1 litre of Aloe Vera Gel, 30 CardioHealth packets and 120 Arctic Sea softgels.
 
 You also get free delivery in Lagos, Abuja, Port Harcourt and Warri, the Daily Routine and BP Log card, the Food Guide and a reorder reminder.
 
