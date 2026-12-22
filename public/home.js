@@ -71,7 +71,7 @@
         method: 'POST', headers: { 'content-type': 'application/json' }, signal: stop.signal,
         body: JSON.stringify({
           name: d.get('customerName'), phone: d.get('customerPhone'), city: loc in STATES ? loc : 'Other',
-          state: d.get('state'), address: d.get('address'), landmark: who ? 'Recipient: ' + who : '', qty: 1,
+          state: d.get('state'), address: d.get('address') + (who ? ` (receiver: ${who})` : ''), landmark: '', qty: 1,
           company: d.get('company'), t: started, source, fbp: cookie('_fbp'), fbc: fbc(),
         }),
       });

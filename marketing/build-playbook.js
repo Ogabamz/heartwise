@@ -8,11 +8,11 @@ Generated from \`public/admin/replies.js\`. Edit that file, then run \`node mark
 
 ## One-time setup in WhatsApp Business (about 15 minutes)
 1. **Business profile:** name Heartwise; category Health/Beauty; description "Original Forever Living heart-support pack. Pay on delivery in Lagos, Abuja, Port Harcourt and Warri."; website ${R.site}.
-2. **Greeting message** (Business tools → Greeting message → send to everyone, after 14 days): paste the greeting below. It sends the Food Guide automatically, so you never send it by hand.
+2. **Greeting message** (Business tools → Greeting message → send to everyone, after 14 days): paste the greeting below.
 3. **Away message** (outside 8 pm – 7 am): paste the away message below.
 4. **Quick replies** (Business tools → Quick replies): add each reply below with its shortcut name.
 5. **Labels:** create Hot, Warm, Cool and Customer (rules in funnel.md).
-6. **Catalogue:** add one item, Heartwise Daily Pack, ₦152,000, with the pack photo and the website link.
+6. **Catalogue:** add one item, Heart Health Combo, ₦150,000, with the pack photo and the website link.
 
 ## Your daily 15 minutes on WhatsApp
 1. Read new chats. The first word shows the source: CHECK, STATUS, PACK or ORDER.
@@ -42,7 +42,7 @@ ${R.away}
 ## Quick replies
 ${q}
 ## Order messages (dashboard buttons)
-Confirm (with account details and both free guides) → Send to rider (with seal rule) → On the way → Send receipt → Day-7 check-in → Ask for testimonial → Reorder reminder (day 25+).
+Confirm (with account details) → Send to rider (with seal rule) → On the way → Send receipt → Day-7 check-in → Ask for testimonial → Reorder reminder (day 25+).
 `;
 fs.writeFileSync(path.join(__dirname, 'whatsapp-playbook.md'), md);
 console.log('written', md.length);

@@ -80,9 +80,9 @@
     });
     $('#tipsHead').textContent = forParent ? 'Three tips to share with them' : 'Your three food and habit tips';
 
-    const msg = `CHECK – Hello Heartwise. I did the Heart Check (score ${score} of 12, for ${forParent ? 'a parent' : 'myself'}). Please send my free Food Guide.`;
-    $('#waGuide').href = `https://wa.me/${cfg.businessWhatsapp}?text=${encodeURIComponent(msg)}`;
-    $('#waGuide').onclick = () => track('Contact', { content_name: 'Heart Check guide', value: score });
+    const msg = `CHECK – Hello Heartwise. I did the Heart Check (score ${score} of 12, for ${forParent ? 'a parent' : 'myself'}). I have a question.`;
+    $('#waAsk').href = `https://wa.me/${cfg.businessWhatsapp}?text=${encodeURIComponent(msg)}`;
+    $('#waAsk').onclick = () => track('Contact', { content_name: 'Heart Check question', value: score });
     $('#toPack').onclick = () => track('HeartCheckToPage', { score }, true);
     track('CompleteRegistration', { content_name: 'Heart Check', value: score, status: forParent ? 'parent' : 'self' });
     r.focus();
@@ -102,7 +102,7 @@
 
   (async () => {
     try { const r = await fetch('/api/config'); if (r.ok) cfg = { ...cfg, ...(await r.json()) }; } catch (e) {}
-    const chat = `https://wa.me/${cfg.businessWhatsapp}?text=${encodeURIComponent('PACK – Hello Heartwise, I have a question about the Daily Pack.')}`;
+    const chat = `https://wa.me/${cfg.businessWhatsapp}?text=${encodeURIComponent('PACK – Hello Heartwise, I have a question about the Heart Health Combo.')}`;
     document.querySelectorAll('[data-wafoot]').forEach((a) => (a.href = chat));
     pixel(cfg.pixelId);
   })();

@@ -7,7 +7,7 @@ export function config(env) {
   const n = (v, d) => (v === undefined || v === '' ? d : Number(v));
   return {
     brand: env.BRAND_NAME || 'Heartwise',
-    product: env.PRODUCT_NAME || 'Heartwise Daily Pack',
+    product: env.PRODUCT_NAME || 'Heart Health Combo',
     unitPrice: n(env.UNIT_PRICE, 150000),
     unitCost: n(env.UNIT_COST, 122000),          // price minus ~₦28,000 profit
     otherDeliveryFee: n(env.OTHER_DELIVERY_FEE, 5000),

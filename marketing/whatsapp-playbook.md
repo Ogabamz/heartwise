@@ -4,11 +4,11 @@ Generated from `public/admin/replies.js`. Edit that file, then run `node marketi
 
 ## One-time setup in WhatsApp Business (about 15 minutes)
 1. **Business profile:** name Heartwise; category Health/Beauty; description "Original Forever Living heart-support pack. Pay on delivery in Lagos, Abuja, Port Harcourt and Warri."; website https://www.heartwise.workers.dev.
-2. **Greeting message** (Business tools → Greeting message → send to everyone, after 14 days): paste the greeting below. It sends the Food Guide automatically, so you never send it by hand.
+2. **Greeting message** (Business tools → Greeting message → send to everyone, after 14 days): paste the greeting below.
 3. **Away message** (outside 8 pm – 7 am): paste the away message below.
 4. **Quick replies** (Business tools → Quick replies): add each reply below with its shortcut name.
 5. **Labels:** create Hot, Warm, Cool and Customer (rules in funnel.md).
-6. **Catalogue:** add one item, Heartwise Daily Pack, ₦152,000, with the pack photo and the website link.
+6. **Catalogue:** add one item, Heart Health Combo, ₦150,000, with the pack photo and the website link.
 
 ## Your daily 15 minutes on WhatsApp
 1. Read new chats. The first word shows the source: CHECK, STATUS, PACK or ORDER.
@@ -29,11 +29,9 @@ Generated from `public/admin/replies.js`. Edit that file, then run `node marketi
 ```
 Welcome to Heartwise. Thank you for your message.
 
-Your free Heart-Smart Nigerian Food Guide: https://www.heartwise.workers.dev/guides/heart-smart-food-guide.pdf
+We sell one thing: the Heart Health Combo. It is three original Forever Living supplements for daily heart support: Aloe Vera Gel, CardioHealth with CoQ10 and Arctic Sea omega-3.
 
-We sell one thing: the Heartwise Daily Pack. It is three original Forever Living supplements for daily heart support: Aloe Vera Gel, CardioHealth with CoQ10 and Arctic Sea omega-3.
-
-₦152,000. Free delivery and pay on delivery in Lagos, Abuja, Port Harcourt and Warri.
+₦150,000. Free delivery and pay on delivery in Lagos, Abuja, Port Harcourt and Warri.
 
 See how it works, or order in one minute: https://www.heartwise.workers.dev
 
@@ -42,7 +40,7 @@ Send your question here. We reply within a few hours.
 
 ## Away message
 ```
-Thank you for your message to Heartwise. We are away now and will reply first thing. You can read about the Daily Pack and order any time here: https://www.heartwise.workers.dev
+Thank you for your message to Heartwise. We are away now and will reply first thing. You can read about the Heart Health Combo and order any time here: https://www.heartwise.workers.dev
 ```
 
 ## Quick replies
@@ -50,7 +48,7 @@ Thank you for your message to Heartwise. We are away now and will reply first th
 *Use when:* What is it? / STATUS ad
 
 ```
-The Heartwise Daily Pack is three original Forever Living food supplements in one daily routine:
+The Heart Health Combo is three original Forever Living food supplements in one daily routine:
 
 1. Aloe Vera Gel (1 litre): the drink you mix into.
 2. CardioHealth with CoQ10 (30 packets): CoQ10 with vitamins B6, B12 and folic acid.
@@ -70,16 +68,16 @@ One simple routine each day:
 2. Stir in one CardioHealth packet and drink it.
 3. Take your Arctic Sea softgels with food.
 
-Follow each label for the exact amount. Every pack comes with our free Daily Routine and BP Log card.
+Follow each label for the exact amount.
 ```
 
 ### /price
 *Use when:* Price / why so much?
 
 ```
-The full pack is ₦152,000. It holds three full-size original products: 1 litre of Aloe Vera Gel, 30 CardioHealth packets and 120 Arctic Sea softgels.
+The full pack is ₦150,000. It holds three full-size original products: 1 litre of Aloe Vera Gel, 30 CardioHealth packets and 120 Arctic Sea softgels.
 
-You also get free delivery in Lagos, Abuja, Port Harcourt and Warri, the Daily Routine and BP Log card, the Food Guide and a reorder reminder.
+You also get a reorder reminder and free delivery in Lagos, Abuja, Port Harcourt and Warri.
 
 You pay only after you see the sealed pack.
 ```
@@ -99,7 +97,7 @@ If a seal is broken or an item is wrong, do not pay. The rider takes it back.
 *Use when:* Outside the four cities
 
 ```
-We deliver to every state. Outside Lagos, Abuja, Port Harcourt and Warri, delivery is ₦5,000 and you pay by transfer before we dispatch. Total for one pack: ₦157,000.
+We deliver to every state. Outside Lagos, Abuja, Port Harcourt and Warri, delivery is ₦5,000 and you pay by transfer before we dispatch. Total for one pack: ₦155,000.
 
 We confirm your order here, then send our account details. You get a receipt and your delivery day.
 ```
@@ -154,24 +152,15 @@ City:
 Number of packs:
 ```
 
-### /guide
-*Use when:* Send the Food Guide
-
-```
-Here is your free Heart-Smart Nigerian Food Guide: https://www.heartwise.workers.dev/guides/heart-smart-food-guide.pdf
-
-Start with page 3: the seasoning cubes. One small change this week makes a difference.
-```
-
 ### /check
 *Use when:* Reply to a CHECK message
 
 ```
-Thank you for doing the Heart Check. Here is your free Food Guide: https://www.heartwise.workers.dev/guides/heart-smart-food-guide.pdf
+Thank you for doing the Heart Check.
 
 Your first step is free: get a BP reading this week. Most pharmacies do it in minutes.
 
-If you want daily support for the heart, this is what we offer: https://www.heartwise.workers.dev/#science
+If you want daily support for the heart, this is what we offer: https://www.heartwise.workers.dev/#combo
 
 Any questions? Ask me here.
 ```
@@ -180,7 +169,7 @@ Any questions? Ask me here.
 *Use when:* Warm lead, next day
 
 ```
-Good morning. Did you get a chance to read the Food Guide?
+Good morning. Did you get a chance to look at the Heart Health Combo?
 
 If you want to start the daily routine, remember: in our four cities you pay only after you see the sealed pack. Order here: https://www.heartwise.workers.dev/#order
 ```
@@ -189,10 +178,10 @@ If you want to start the daily routine, remember: in our four cities you pay onl
 *Use when:* Cool lead, day 3, last message
 
 ```
-Hello. This is my last message so I do not disturb you. If you ever want the Heartwise Daily Pack for yourself or a parent, the link is here: https://www.heartwise.workers.dev
+Hello. This is my last message so I do not disturb you. If you ever want the Heart Health Combo for yourself or a parent, the link is here: https://www.heartwise.workers.dev
 
 Stay well, and do check the BP.
 ```
 
 ## Order messages (dashboard buttons)
-Confirm (with account details and both free guides) → Send to rider (with seal rule) → On the way → Send receipt → Day-7 check-in → Ask for testimonial → Reorder reminder (day 25+).
+Confirm (with account details) → Send to rider (with seal rule) → On the way → Send receipt → Day-7 check-in → Ask for testimonial → Reorder reminder (day 25+).

@@ -1,6 +1,6 @@
 # Heartwise
 
-Heartwise sells one product: the Heartwise Daily Pack. The pack holds Forever Aloe Vera Gel, Forever CardioHealth with CoQ10 and Forever Arctic Sea. It costs ₦152,000. Delivery is free with pay on delivery in Lagos, Abuja, Port Harcourt and Warri. Other states pay ₦5,000 delivery before dispatch. Orders end in a WhatsApp chat on 0916 852 4520.
+Heartwise sells one product: the Heart Health Combo. The pack holds Forever Aloe Vera Gel, Forever CardioHealth with CoQ10 and Forever Arctic Sea. It costs ₦150,000. Delivery is free with pay on delivery in Lagos, Abuja, Port Harcourt and Warri. Other states pay ₦5,000 delivery before dispatch. Orders end in a WhatsApp chat on 0906 348 3741.
 
 ## Who we talk to
 - **The carer.** Adults aged 28–45 who worry about a parent's heart, BP or a stroke in the family. Often they live in another city or abroad. They pay. They want something they can send and trust.
@@ -35,4 +35,4 @@ Plain, warm and calm. Short active sentences. Speak like a trusted son or daught
 5. "Works alongside your doctor's advice." (against fake-cure fatigue)
 
 ## Contact block
-WhatsApp 0916 852 4520 · www.heartwise.workers.dev
+WhatsApp 0906 348 3741 · www.heartwise.workers.dev

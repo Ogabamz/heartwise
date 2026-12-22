@@ -25,7 +25,7 @@ export async function sendEvent(env, eventName, o, value) {
       action_source: 'website',
       event_source_url: env.SITE_URL || undefined,
       user_data,
-      custom_data: { currency: 'NGN', value, content_name: 'Heartwise Daily Pack', num_items: o.qty },
+      custom_data: { currency: 'NGN', value, content_name: 'Heart Health Combo', num_items: o.qty },
     }],
     ...(env.META_TEST_CODE ? { test_event_code: env.META_TEST_CODE } : {}),
   };
