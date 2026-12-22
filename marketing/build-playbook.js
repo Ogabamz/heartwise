@@ -15,13 +15,12 @@ Generated from \`public/admin/replies.js\`. Edit that file, then run \`node mark
 6. **Catalogue:** add one item, Heart Health Combo, ₦150,000, with the pack photo and the website link.
 
 ## Your daily 15 minutes on WhatsApp
-1. Read new chats. The first word shows the source: CHECK, STATUS, PACK or ORDER.
+1. Read new chats. The first word shows the source: STATUS, PACK or ORDER.
 2. ORDER → open the dashboard, tap **Confirm** on that order. Label Hot.
-3. CHECK → send /check. Label Warm if score is 7 or more or it is for a parent, otherwise Cool.
-4. STATUS → send /what. Label Warm.
-5. PACK → answer with the matching quick reply below. Label Hot if they asked price, delivery or payment.
-6. Questions → use the quick reply that fits. Never type claims from memory.
-7. Follow up: Hot in 1 hour; Warm next day with /follow1; Cool on day 3 with /follow3, then stop.
+3. STATUS → send /what. Label Warm.
+4. PACK → answer with the matching quick reply below. Label Hot if they asked price, delivery or payment.
+5. Questions → use the quick reply that fits. Never type claims from memory.
+6. Follow up: Hot in 1 hour; Warm next day with /follow1; Cool on day 3 with /follow3, then stop.
 
 ## Golden rules
 - Never say cure, treat, heal, reverse or lower BP. Never tell anyone to stop or reduce medicine.

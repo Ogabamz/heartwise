@@ -75,14 +75,6 @@ Phone:
 Full address and landmark:
 City:
 Number of packs:` },
-      { key: 'check', when: 'Reply to a CHECK message', text:
-`Thank you for doing the Heart Check.
-
-Your first step is free: get a BP reading this week. Most pharmacies do it in minutes.
-
-If you want daily support for the heart, this is what we offer: ${SITE}/#combo
-
-Any questions? Ask me here.` },
       { key: 'follow1', when: 'Warm lead, next day', text:
 `Good morning. Did you get a chance to look at the Heart Health Combo?
 

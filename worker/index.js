@@ -23,6 +23,8 @@ export default {
     if (p === '/api/order' && request.method === 'POST') return orderApi.onRequestPost(c);
     if (p.startsWith('/api/admin/')) { c.params.path = p.slice(11).split('/').filter(Boolean); return adminApi.onRequest(c); }
     if (p.startsWith('/api/')) return new Response('Not found', { status: 404 });
+    // The quiz has ended. Old ad links go to the sales page and keep their tracking.
+    if (p === '/check' || p === '/check.html') return Response.redirect(url.origin + '/' + url.search, 302);
     if (p === '/admin') return Response.redirect(url.origin + '/admin/', 301);
     return serve(p) || serve('/index.html');
   },

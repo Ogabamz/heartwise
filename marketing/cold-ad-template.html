@@ -31,14 +31,14 @@ const PULSE=(w)=>`<svg class="pulse" viewBox="0 0 1080 200" width="${w}" height=
 const V={
  C:{eyebrow:'1 in 3 Nigerian adults has high blood pressure.', h:'Most of them <em>feel fine.</em>',
     body:'High blood pressure is called the <b>silent killer</b>. It often shows no sign until a stroke. Nigerian stroke experts say about <b>1 in 4 stroke patients is under 50.</b>',
-    feedCta:'Take the free 1-minute Heart Check', statusCta:'Tap “Send message”', statusSmall:'Ask us anything about heart support'},
+    feedCta:'See the Heart Health Combo', statusCta:'Tap “Send message”', statusSmall:'Ask us anything about heart support'},
  D:{eyebrow:'A question for every Nigerian son and daughter:', h:'When last did <em>Mummy</em> check her BP?',
     body:'High blood pressure usually has <b>no signs</b>. A pharmacy check takes <b>five minutes</b>. One number can protect the woman who raised you.',
-    feedCta:'Take the free Heart Check for her', statusCta:'Tap “Send message”', statusSmall:'Ask us anything about heart support', monitor:true},
+    feedCta:'See the Heart Health Combo', statusCta:'Tap “Send message”', statusSmall:'Ask us anything about heart support', monitor:true},
 };
 function ad(id,fmt,v){
  const S=fmt==='status', W=1080, H=S?1920:1350, c=V[v], t=S?200:56;
- const small = S ? c.statusSmall : 'Then get three simple food and habit tips';
+ const small = S ? c.statusSmall : 'Pay on delivery in Lagos, Abuja, Port Harcourt and Warri';
  return `<div class="ad" id="${id}" style="width:${W}px;height:${H}px">
   <div class="logo" style="top:${t}px">${LOGO}Heartwise</div>
   <div class="eyebrow" style="top:${t+120}px">${c.eyebrow}</div>
@@ -47,7 +47,7 @@ function ad(id,fmt,v){
    :`<div style="position:absolute;left:0;top:${t+(S?700:470)}px">${PULSE(W)}</div>`}
   <div class="body" style="top:${S?1170:t+(c.monitor?620:690)}px">${c.body}</div>
   <div class="cta" style="${S?'bottom:400px':'bottom:150px'}">${S?c.statusCta:c.feedCta}<small>${small}</small></div>
-  ${S?`<div class="free" style="bottom:335px">Chat with us on WhatsApp 0906 348 3741.</div>`:`<div class="free" style="bottom:96px">Free. One minute. For you or a parent.</div>`}
+  ${S?`<div class="free" style="bottom:335px">Chat with us on WhatsApp 0906 348 3741.</div>`:`<div class="free" style="bottom:96px">For you or a parent.</div>`}
   <div class="foot" style="${S?'bottom:270px':''}">This is general information, not a diagnosis. Heartwise sells food supplements, not medicine.</div>
  </div>`;}
 document.getElementById('out').innerHTML=ad('coldC-feed','feed','C')+ad('coldD-feed','feed','D')+ad('coldC-status','status','C')+ad('coldD-status','status','D');

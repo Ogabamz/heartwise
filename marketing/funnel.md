@@ -12,7 +12,6 @@ This file is the single source of truth. Every ad, page, video and WhatsApp mess
 | Payment | Bank transfer. Account details only in the WhatsApp confirmation. Never on the site or ads. |
 | WhatsApp | 0906 348 3741 (wa.me/2349063483741) |
 | Website | www.heartwise.workers.dev |
-| Quiz | www.heartwise.workers.dev/check |
 | Dose | "Follow each label." We give no dose numbers until confirmed. |
 | Disclaimer | "Food supplements. Not a medicine. If you take medicine, ask your doctor first." |
 
@@ -36,10 +35,7 @@ This file is the single source of truth. Every ad, page, video and WhatsApp mess
 ```
 COLD (does not know us)
   Ad "It gives no warning" / "When last did Mummy check her BP?"
-     → /check quiz (1 minute)
-         → result: "Check your BP first" + 3 food tips
-             → WhatsApp "CHECK" message → story + page link → order
-             → or "See the combo" → sales page → order form
+     → sales page → order form → WhatsApp confirm
   Status ad (click-to-WhatsApp)
      → WhatsApp "STATUS" message → what it is + page link → order
 
@@ -57,14 +53,13 @@ Every pre-filled message starts with a code word, so Bamz knows the source at a 
 
 | Code | Source | Pre-filled text |
 |---|---|---|
-| CHECK | Quiz result | `CHECK – Hello Heartwise. I did the Heart Check (score X of 12, for myself / for a parent). I have a question.` |
 | STATUS | Status and click-to-WhatsApp ads | `STATUS – Hello Heartwise. I saw your ad. What is the Heart Health Combo?` (set in Ads Manager) |
 | PACK | Sales page | `PACK – Hello Heartwise, I have a question about the Heart Health Combo.` |
 | ORDER | After the order form | `ORDER – Hello Heartwise, I just placed order HW-XXXX.` |
 
 ## Lead labels (WhatsApp Business labels)
 - **Hot:** placed an order, or asked price, delivery or payment.
-- **Warm:** finished the quiz with score 7 or more, or is buying for a parent.
+- **Warm:** is buying for a parent, or asked what the combo is.
 - **Cool:** asked a general question only.
 - **Customer:** paid at least once.
 Follow up Hot within 1 hour, Warm the next day, Cool on day 3 once only.
@@ -73,14 +68,16 @@ Follow up Hot within 1 hour, Warm the next day, Cool on day 3 once only.
 See brand-context.md. Never: cure, treat, heal, reverse, lower BP, stop or replace medicine. Never ask "Do you have high BP?" in an ad.
 
 ## Ads and where each one goes
+The finished cold ads (C and D) and the 45 s video still show the old quiz. Do not run them until they are remade.
+
 | Ad | File | Audience | Destination | Primary text (first line) |
 |---|---|---|---|---|
-| C feed "Most of them feel fine" | ads/ad-coldC-feed.jpg | Cold, 35–65, 4 cities | /check?utm_campaign=cold-silent | 1 in 3 Nigerian adults has high blood pressure, and most feel nothing. Take the free 1-minute Heart Check. |
-| D feed "When last did Mummy check her BP?" | ads/ad-coldD-feed.jpg | Cold, 25–45 (carers) | /check?utm_campaign=cold-mummy | High blood pressure usually has no signs. Do the free Heart Check for her in one minute. |
+| C feed "Most of them feel fine" | ads/ad-coldC-feed.jpg | Cold, 35–65, 4 cities | /?utm_campaign=cold-silent | 1 in 3 Nigerian adults has high blood pressure, and most feel nothing. See the Heart Health Combo. |
+| D feed "When last did Mummy check her BP?" | ads/ad-coldD-feed.jpg | Cold, 25–45 (carers) | /?utm_campaign=cold-mummy | High blood pressure usually has no signs. Show her you care with the Heart Health Combo. |
 | C Status | ads/ad-coldC-status.jpg | Cold | Click-to-WhatsApp, pre-filled `STATUS – Hello Heartwise. I saw your ad. What is the Heart Health Combo?` | Original Forever heart-support products. Tap Send message. |
 | D Status | ads/ad-coldD-status.jpg | Cold carers | Click-to-WhatsApp, same pre-filled text | When last did Mummy check her BP? Tap Send message to talk to us. |
-| Explainer video 45 s | ads/heartwise-explainer-45s.mp4 | Cold and warm, Reels and Status | /check?utm_campaign=video | Watch: why your heart needs more after 40. |
-| A feed / Status "Daily Heart Care Pack" | ads/ad-feedA.jpg, ad-statusA.jpg | Warm: page and quiz visitors, chatters | /?utm_campaign=warm-pack#order or WhatsApp `STATUS – Hello Heartwise. I saw your ad. What is the Heart Health Combo?` | Original Forever heart-support pack. Pay on delivery. |
+| Explainer video 45 s | ads/heartwise-explainer-45s.mp4 | Cold and warm, Reels and Status | /?utm_campaign=video | Watch: why your heart needs more after 40. |
+| A feed / Status "Daily Heart Care Pack" | ads/ad-feedA.jpg, ad-statusA.jpg | Warm: page visitors, chatters | /?utm_campaign=warm-pack#order or WhatsApp `STATUS – Hello Heartwise. I saw your ad. What is the Heart Health Combo?` | Original Forever heart-support pack. Pay on delivery. |
 | B feed / Status "For Mummy and Daddy" | ads/ad-feedB.jpg, ad-statusB.jpg | Warm carers | /?utm_campaign=warm-parents#order or WhatsApp (same) | Send daily heart care to your parents. They pay when it arrives. |
 
-**Budget split at ₦3,000 a day:** cold ₦2,000 (quiz + Status), warm retargeting ₦1,000 (pixel visitors and WhatsApp chatters). Retargeting audiences need about 2 weeks of cold traffic first; until then run cold only.
+**Budget split at ₦3,000 a day:** cold ₦2,000 (sales page + Status), warm retargeting ₦1,000 (pixel visitors and WhatsApp chatters). Retargeting audiences need about 2 weeks of cold traffic first; until then run cold only.
